@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" role="img" aria-labelledby="t d">
+  <title id="t">한 금융회사 안의 보호 묶음 4가지</title>
+  <desc id="d">2026년 11월 기준 예금자보호법 시행령 제18조에 따라 한 금융회사 안에서도 일반 예금·적금, 퇴직연금(DC형·IRP 안의 예금), 연금저축(신탁·보험), 보험회사 사고보험금은 각각 1억 원씩 따로 보호됩니다. ISA 안의 예금은 일반 예금과 합쳐 1억 원입니다.</desc>
+  <rect x="0" y="0" width="560" height="600" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">한 회사 안의 보호 묶음 4가지</text>
+    <text x="32" y="88" font-size="17" fill="#475569">묶음마다 1명당 1억 원씩 따로 보호</text>
+
+    <rect x="32" y="116" width="496" height="100" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="52" y="152" font-size="20" font-weight="800" fill="#1d4ed8">일반 예금·적금</text>
+    <text x="508" y="152" font-size="20" font-weight="800" fill="#1d4ed8" text-anchor="end">1억 원</text>
+    <text x="52" y="184" font-size="16" fill="#334155">정기예금, 적금, 외화예금, 보통예금</text>
+    <text x="52" y="206" font-size="16" font-weight="700" fill="#b91c1c">ISA 안의 예금도 여기에 합쳐요</text>
+
+    <rect x="32" y="232" width="496" height="84" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="52" y="268" font-size="20" font-weight="800" fill="#15803d">퇴직연금</text>
+    <text x="508" y="268" font-size="20" font-weight="800" fill="#15803d" text-anchor="end">1억 원</text>
+    <text x="52" y="298" font-size="16" fill="#334155">DC형·IRP 가운데 예금으로 굴리는 돈</text>
+
+    <rect x="32" y="332" width="496" height="84" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="52" y="368" font-size="20" font-weight="800" fill="#b45309">연금저축</text>
+    <text x="508" y="368" font-size="20" font-weight="800" fill="#b45309" text-anchor="end">1억 원</text>
+    <text x="52" y="398" font-size="16" fill="#334155">연금저축신탁·연금저축보험</text>
+
+    <rect x="32" y="432" width="496" height="84" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="52" y="468" font-size="20" font-weight="800" fill="#6d28d9">사고보험금</text>
+    <text x="508" y="468" font-size="20" font-weight="800" fill="#6d28d9" text-anchor="end">1억 원</text>
+    <text x="52" y="498" font-size="16" fill="#334155">보험회사가 사고로 줄 보험금</text>
+
+    <text x="32" y="556" font-size="15" fill="#64748b">원금과 이자를 합친 금액 기준 · 펀드·ETF는 보호 대상 아님</text>
+    <text x="32" y="580" font-size="15" fill="#64748b">2026년 11월 기준 예금자보호법 시행령 제18조</text>
+  </g>
+</svg>

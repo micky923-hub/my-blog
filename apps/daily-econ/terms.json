@@ -1565,6 +1565,29 @@
       "checkYear": null,
       "addedAt": "2026-11-29",
       "addedBy": "routine"
+    },
+    {
+      "id": "repurchase-agreement-rp",
+      "term": "환매조건부채권(RP)",
+      "category": "저축",
+      "level": 2,
+      "short": "금융회사가 정해진 기간 뒤 다시 사 가는 조건으로 고객에게 파는 채권 상품",
+      "lines": [
+        "증권사나 은행이 채권을 맡기고 약속한 날 이자를 붙여 다시 사 가는 구조예요.",
+        "금리가 정해져 있어 예금처럼 보이지만 예금이 아니라 투자 상품이에요.",
+        "그래서 예금자보호 대상이 아니고, 증권 계좌 현금도 RP로 굴리면 보호에서 빠져요."
+      ],
+      "example": "증권사 앱에서 RP 금리가 예금과 비슷해 보여도, 1억 원 보호 한도 계산에서는 빼고 생각하면 돼요.",
+      "quiz": {
+        "statement": "RP는 금리가 정해져 있으므로 예금처럼 금융회사별 1억 원까지 보호된다.",
+        "answer": false,
+        "explain": "예금자보호법 시행령은 환매조건부채권(RP)을 보호 대상에서 빼고 있어서, 금리가 정해져 있어도 보호받지 못해요."
+      },
+      "post": "2026-deposit-protection-limit-guide",
+      "postLabel": "예금자보호 한도 글 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-11-30",
+      "addedBy": "routine"
     }
   ]
 }
