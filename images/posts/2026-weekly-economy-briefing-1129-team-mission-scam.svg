@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="t d">
+  <title id="t">팀미션사기가 진행되는 순서</title>
+  <desc id="d">팀미션사기는 고수익 부업 광고, 단체 채팅방 초대, 소액 수익 실제 지급, 미션마다 입금액 키우기, 입금을 망설이면 정산 불가 압박, 마지막 큰돈 입금 뒤 강제퇴장 순서로 진행됩니다. 선입금을 요구받는 단계에서 멈춰야 합니다.</desc>
+  <rect x="0" y="0" width="560" height="560" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">팀미션사기는 이렇게 진행됩니다</text>
+    <text x="32" y="88" font-size="17" fill="#475569">금융위원회 11월 26일 주의보</text>
+
+    <g font-size="18">
+      <rect x="32" y="108" width="496" height="52" rx="12" fill="#e0f2fe"/>
+      <text x="52" y="141" font-weight="800" fill="#0369a1">1</text>
+      <text x="80" y="141" fill="#0f172a">SNS·문자로 "고수익 부업" 광고</text>
+
+      <rect x="32" y="172" width="496" height="52" rx="12" fill="#e0f2fe"/>
+      <text x="52" y="205" font-weight="800" fill="#0369a1">2</text>
+      <text x="80" y="205" fill="#0f172a">단체 채팅방 초대, 바람잡이 수익 인증</text>
+
+      <rect x="32" y="236" width="496" height="52" rx="12" fill="#e0f2fe"/>
+      <text x="52" y="269" font-weight="800" fill="#0369a1">3</text>
+      <text x="80" y="269" fill="#0f172a">처음엔 작은 수익을 실제로 지급</text>
+
+      <rect x="32" y="300" width="496" height="52" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+      <text x="52" y="333" font-weight="800" fill="#c2410c">4</text>
+      <text x="80" y="333" font-weight="700" fill="#9a3412">미션마다 입금액 키우기 ← 여기서 멈추세요</text>
+
+      <rect x="32" y="364" width="496" height="52" rx="12" fill="#fee2e2"/>
+      <text x="52" y="397" font-weight="800" fill="#b91c1c">5</text>
+      <text x="80" y="397" fill="#0f172a">망설이면 "팀 전체 정산 불가" 압박</text>
+
+      <rect x="32" y="428" width="496" height="52" rx="12" fill="#fee2e2"/>
+      <text x="52" y="461" font-weight="800" fill="#b91c1c">6</text>
+      <text x="80" y="461" fill="#0f172a">큰돈 입금 뒤 강제퇴장, 연락 끊김</text>
+    </g>
+    <text x="32" y="524" font-size="16" fill="#475569">선입금을 요구하면 단체든 1:1이든 사기를 의심하세요</text>
+  </g>
+</svg>

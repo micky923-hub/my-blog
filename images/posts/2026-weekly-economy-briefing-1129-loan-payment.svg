@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="t d">
+  <title id="t">기준금리 0.25%p 인상 때 늘어나는 월 상환액</title>
+  <desc id="d">30년 원리금균등 상환에서 대출 금리가 연 4.50%에서 4.75%로 오르면 월 상환액은 1억 원 1만 4,962원, 3억 원 4만 4,887원, 5억 원 7만 4,810원 늘어납니다. 3억 원이면 1년에 53만 8,644원입니다.</desc>
+  <rect x="0" y="0" width="560" height="440" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">금리 0.25%p 오르면, 한 달에</text>
+    <text x="32" y="88" font-size="17" fill="#475569">30년 원리금균등 · 연 4.50% → 4.75% 가정</text>
+
+    <text x="32" y="140" font-size="18" font-weight="700" fill="#334155">대출 1억 원</text>
+    <rect x="32" y="152" width="66" height="38" rx="8" fill="#93c5fd"/>
+    <text x="110" y="178" font-size="19" font-weight="800" fill="#1e3a8a">+1만 4,962원</text>
+
+    <text x="32" y="230" font-size="18" font-weight="700" fill="#334155">대출 3억 원</text>
+    <rect x="32" y="242" width="198" height="38" rx="8" fill="#3b82f6"/>
+    <text x="242" y="268" font-size="19" font-weight="800" fill="#1e3a8a">+4만 4,887원</text>
+
+    <text x="32" y="320" font-size="18" font-weight="700" fill="#334155">대출 5억 원</text>
+    <rect x="32" y="332" width="330" height="38" rx="8" fill="#1d4ed8"/>
+    <text x="374" y="358" font-size="19" font-weight="800" fill="#1e3a8a">+7만 4,810원</text>
+
+    <text x="32" y="412" font-size="16" fill="#475569">3억 원이면 1년에 53만 8,644원을 더 냅니다</text>
+  </g>
+</svg>
