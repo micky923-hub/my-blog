@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+  <title id="t">12월 돈 마감 달력</title>
+  <desc id="d">12월 15일까지 종부세 납부와 분납 신청, 12월 중순까지 연금저축·IRP 입금, 12월 31일까지 고향사랑기부·에너지바우처 신청·문화누리카드 잔액 사용, 2027년 1월 16일부터 31일까지 자동차세 연납입니다.</desc>
+  <rect x="0" y="0" width="560" height="520" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="28" font-weight="800" fill="#0f172a">12월 돈 마감 달력</text>
+    <text x="32" y="90" font-size="17" fill="#475569">날짜를 넘기면 되돌릴 수 없는 것부터</text>
+    <line x1="62" y1="130" x2="62" y2="470" stroke="#cbd5e1" stroke-width="4"/>
+
+    <circle cx="62" cy="140" r="12" fill="#dc2626"/>
+    <text x="90" y="134" font-size="20" font-weight="800" fill="#dc2626">12월 15일(화)</text>
+    <text x="90" y="162" font-size="17" fill="#334155">종부세 납부 · 250만 원 넘으면 분납 신청</text>
+
+    <circle cx="62" cy="226" r="12" fill="#3b82f6"/>
+    <text x="90" y="220" font-size="20" font-weight="800" fill="#1d4ed8">12월 중순</text>
+    <text x="90" y="248" font-size="17" fill="#334155">연금저축·IRP 남은 한도 입금</text>
+
+    <circle cx="62" cy="312" r="12" fill="#16a34a"/>
+    <text x="90" y="306" font-size="20" font-weight="800" fill="#15803d">12월 31일(목)</text>
+    <text x="90" y="334" font-size="17" fill="#334155">고향사랑기부 · 에너지바우처 신청</text>
+    <text x="90" y="358" font-size="17" fill="#334155">문화누리카드 남은 돈 모두 쓰기</text>
+
+    <circle cx="62" cy="420" r="12" fill="#6366f1"/>
+    <text x="90" y="414" font-size="20" font-weight="800" fill="#4f46e5">1월 16~31일</text>
+    <text x="90" y="442" font-size="17" fill="#334155">자동차세 연납 · 1년치의 약 4.57% 할인</text>
+  </g>
+</svg>
