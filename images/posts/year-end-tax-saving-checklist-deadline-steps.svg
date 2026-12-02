@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" role="img" aria-labelledby="t d">
   <title id="t">12월 31일까지의 연말 절세 마감 순서</title>
-  <desc id="d">11월 말까지 홈택스 미리보기로 카드 사용액과 결정세액을 확인하고 무주택 확인서를 냅니다. 12월 중순까지 연금저축·IRP 남은 한도를 넣고 고향사랑기부를 합니다. 12월 31일에 올해 공제가 마감되고, 1월에는 간소화 자료를 확인한 뒤 월세·안경 서류를 회사에 냅니다.</desc>
+  <desc id="d">12월 첫 주에 홈택스 미리보기로 카드 사용액과 결정세액을 확인하고 무주택 확인서를 냅니다. 12월 중순까지 연금저축·IRP 남은 한도를 넣고 고향사랑기부를 합니다. 12월 31일에 올해 공제가 마감되고, 1월에는 간소화 자료를 확인한 뒤 월세·안경 서류를 회사에 냅니다.</desc>
   <rect x="0" y="0" width="560" height="600" rx="22" fill="#f8fafc"/>
   <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
     <text x="32" y="56" font-size="28" font-weight="800" fill="#0f172a">12월 31일까지, 이 순서로</text>
@@ -10,7 +10,7 @@
 
     <circle cx="62" cy="136" r="20" fill="#3b82f6"/>
     <text x="62" y="143" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">1</text>
-    <text x="98" y="132" font-size="21" font-weight="800" fill="#0f172a">11월 말까지 확인</text>
+    <text x="98" y="132" font-size="21" font-weight="800" fill="#0f172a">12월 첫 주 확인</text>
     <text x="98" y="158" font-size="16" fill="#475569">미리보기 카드·결정세액, 무주택 확인서</text>
 
     <circle cx="62" cy="216" r="20" fill="#3b82f6"/>
