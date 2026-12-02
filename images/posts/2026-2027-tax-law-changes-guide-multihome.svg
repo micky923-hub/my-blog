@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d">
+  <title id="t">다주택자 양도세 중과분 비교(과세표준 1억 원)</title>
+  <desc id="d">조정대상지역 과세표준 1억 원 기준 중과분 세금은 2주택자가 지금 2,000만 원, 2027년 양도 500만 원, 2028년 양도 1,000만 원입니다. 3주택 이상은 지금 3,000만 원, 2027년 1,000만 원, 2028년 1,500만 원입니다.</desc>
+  <rect x="0" y="0" width="560" height="500" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">다주택 중과분, 언제 파느냐</text>
+    <text x="32" y="88" font-size="16" fill="#475569">조정대상지역 · 과세표준 1억 원 · 기본세율 위 가산분만</text>
+
+    <text x="32" y="138" font-size="20" font-weight="800" fill="#0f172a">2주택자</text>
+    <text x="32" y="174" font-size="16" fill="#334155">지금</text>
+    <rect x="110" y="156" width="240" height="26" rx="6" fill="#94a3b8"/>
+    <text x="360" y="176" font-size="17" font-weight="700" fill="#0f172a">2,000만 원</text>
+    <text x="32" y="210" font-size="16" fill="#334155">2027년</text>
+    <rect x="110" y="192" width="60" height="26" rx="6" fill="#16a34a"/>
+    <text x="180" y="212" font-size="17" font-weight="800" fill="#15803d">500만 원</text>
+    <text x="32" y="246" font-size="16" fill="#334155">2028년</text>
+    <rect x="110" y="228" width="120" height="26" rx="6" fill="#f59e0b"/>
+    <text x="240" y="248" font-size="17" font-weight="700" fill="#0f172a">1,000만 원</text>
+
+    <text x="32" y="304" font-size="20" font-weight="800" fill="#0f172a">3주택 이상</text>
+    <text x="32" y="340" font-size="16" fill="#334155">지금</text>
+    <rect x="110" y="322" width="330" height="26" rx="6" fill="#94a3b8"/>
+    <text x="446" y="342" font-size="17" font-weight="700" fill="#0f172a">3,000만 원</text>
+    <text x="32" y="376" font-size="16" fill="#334155">2027년</text>
+    <rect x="110" y="358" width="110" height="26" rx="6" fill="#16a34a"/>
+    <text x="230" y="378" font-size="17" font-weight="800" fill="#15803d">1,000만 원</text>
+    <text x="32" y="412" font-size="16" fill="#334155">2028년</text>
+    <rect x="110" y="394" width="165" height="26" rx="6" fill="#f59e0b"/>
+    <text x="285" y="414" font-size="17" font-weight="700" fill="#0f172a">1,500만 원</text>
+
+    <rect x="32" y="440" width="496" height="42" rx="12" fill="#dcfce7"/>
+    <text x="50" y="467" font-size="16" font-weight="700" fill="#166534">완화는 2028년 양도분까지 한시 · 지방소득세 제외</text>
+  </g>
+</svg>

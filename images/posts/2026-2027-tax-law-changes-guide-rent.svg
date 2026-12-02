@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+  <title id="t">월세 세액공제 한도 1,400만 원으로 늘 때 공제액 비교</title>
+  <desc id="d">월세 70만 원(총급여 4,000만 원)은 142만 8천 원으로 변화가 없습니다. 월세 100만 원(총급여 5,000만 원)은 170만 원에서 204만 원으로, 월세 120만 원(총급여 7,000만 원)은 150만 원에서 210만 원으로 늘어납니다.</desc>
+  <rect x="0" y="0" width="560" height="520" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">월세 공제 한도가 늘면</text>
+    <text x="32" y="88" font-size="16" fill="#475569">세액공제액 · 지방소득세 제외 · 2026년 12월 기준</text>
+    <rect x="32" y="106" width="18" height="18" rx="4" fill="#94a3b8"/>
+    <text x="58" y="121" font-size="16" fill="#334155">지금 1,000만 원</text>
+    <rect x="200" y="106" width="18" height="18" rx="4" fill="#2563eb"/>
+    <text x="226" y="121" font-size="16" fill="#334155">새 한도 1,400만 원</text>
+
+    <text x="32" y="170" font-size="19" font-weight="700" fill="#0f172a">월세 70만 원 · 총급여 4,000만 원</text>
+    <rect x="32" y="182" width="238" height="28" rx="6" fill="#94a3b8"/>
+    <text x="280" y="203" font-size="17" font-weight="700" fill="#0f172a">142만 8천 원</text>
+    <rect x="32" y="216" width="238" height="28" rx="6" fill="#2563eb"/>
+    <text x="280" y="237" font-size="17" font-weight="700" fill="#0f172a">142만 8천 원 (같음)</text>
+
+    <text x="32" y="290" font-size="19" font-weight="700" fill="#0f172a">월세 100만 원 · 총급여 5,000만 원</text>
+    <rect x="32" y="302" width="283" height="28" rx="6" fill="#94a3b8"/>
+    <text x="325" y="323" font-size="17" font-weight="700" fill="#0f172a">170만 원</text>
+    <rect x="32" y="336" width="340" height="28" rx="6" fill="#2563eb"/>
+    <text x="382" y="357" font-size="17" font-weight="800" fill="#1d4ed8">204만 원 (+34만)</text>
+
+    <text x="32" y="410" font-size="19" font-weight="700" fill="#0f172a">월세 120만 원 · 총급여 7,000만 원</text>
+    <rect x="32" y="422" width="250" height="28" rx="6" fill="#94a3b8"/>
+    <text x="292" y="443" font-size="17" font-weight="700" fill="#0f172a">150만 원</text>
+    <rect x="32" y="456" width="350" height="28" rx="6" fill="#2563eb"/>
+    <text x="392" y="477" font-size="17" font-weight="800" fill="#1d4ed8">210만 원 (+60만)</text>
+  </g>
+</svg>
