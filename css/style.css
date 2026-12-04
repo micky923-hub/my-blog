@@ -2942,3 +2942,24 @@ a:focus-visible {
   color: var(--color-text-secondary);
   margin: -0.25rem 0 0.75rem;
 }
+
+/* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 40px 이상으로 (2026-12-04 점검) */
+@media (max-width: 640px) {
+  .keyword-btn,
+  .sort-toggle,
+  .theme-toggle {
+    min-height: 40px;
+  }
+  .font-toggle {
+    height: 40px;
+  }
+  .font-toggle-knob {
+    top: 8px;
+  }
+  .tag-link,
+  .pre-footer-tag {
+    display: inline-flex !important;
+    align-items: center;
+    min-height: 40px;
+  }
+}
