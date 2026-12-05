@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자동차세 연납 계산기 2027 (배기량·전기차·차령 경감 할인액) — Financial Diary</title>
+  <meta name="description" content="자동차세 연납 할인을 계산해요. 배기량(또는 전기차)과 등록 연도를 넣으면 교육세 포함 연 세액, 1월 연납 약 4.57% 할인액과 낼 금액, 3월·6월·9월 비교, 같은 돈을 예금에 둔 이자와의 차이를 보여 줘요. 2027년 지방세법 기준.">
+  <link rel="canonical" href="https://financialdiary.co.kr/apps/car-tax-calculator/">
+  <meta property="og:title" content="자동차세 연납 계산기 2027 (배기량·전기차·차령 경감 할인액) — Financial Diary">
+  <meta property="og:description" content="자동차세 연납 할인을 계산해요. 배기량(또는 전기차)과 등록 연도를 넣으면 교육세 포함 연 세액, 1월 연납 약 4.57% 할인액과 낼 금액, 3월·6월·9월 비교, 같은 돈을 예금에 둔 이자와의 차이를 보여 줘요. 2027년 지방세법 기준.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://financialdiary.co.kr/apps/car-tax-calculator/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="Financial Diary">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&amp;h=630&amp;fit=crop">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <script>
+    (function(){ var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t); })();
+  </script>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://financialdiary.co.kr/apps/car-tax-calculator/#app",
+        "name": "자동차세 연납 계산기",
+        "url": "https://financialdiary.co.kr/apps/car-tax-calculator/",
+        "description": "자동차세 연납 할인을 계산해요. 배기량(또는 전기차)과 등록 연도를 넣으면 교육세 포함 연 세액, 1월 연납 약 4.57% 할인액과 낼 금액, 3월·6월·9월 비교, 같은 돈을 예금에 둔 이자와의 차이를 보여 줘요. 2027년 지방세법 기준.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "JavaScript를 지원하는 웹 브라우저",
+        "inLanguage": "ko-KR",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "isPartOf": {
+          "@id": "https://financialdiary.co.kr/#website"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Financial Diary",
+          "url": "https://financialdiary.co.kr/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://financialdiary.co.kr/apps/car-tax-calculator/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "자동차세 연납 할인율은 2027년에 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "이자율은 연 5%예요. 1월 16~31일에 내면 1년치 세금의 약 4.57%, 3월은 약 3.77%, 6월은 2.5%, 9월은 1.25%를 덜 내요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "1,999cc 차는 1월에 연납하면 얼마를 내나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "차령 2년 이하라면 교육세 포함 연 세액 519,740원에서 23,780원을 빼고 495,960원을 내요. 차령이 3년 이상이면 세금이 더 줄어요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "전기차 자동차세는 얼마이고 연납 할인도 받나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "전기·수소차는 1년 10만 원에 교육세 3만 원을 더해 13만 원이에요. 1월에 연납하면 5,948원을 덜 내고 124,052원을 내요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "차가 오래되면 자동차세가 줄어드나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "배기량으로 세금을 매기는 차는 3년차부터 매년 5%씩 줄고 12년차에 50%까지 줄어요. 1,999cc 차가 차령 5년이면 연 세액이 441,779원이에요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "연납 신청은 어디서 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "위택스에서 하고, 서울에 등록된 차는 서울시 이택스에서 해요. 시·군·구청 세무 부서에서도 할 수 있어요. 2027년 1월 31일은 일요일이니 미리 내세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "연납 대신 그 돈을 예금에 두면 더 이득 아닌가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1,999cc 차의 반년 세액을 연 3% 예금에 둔다고 가정하면 세후 이자는 약 8,794원이에요. 1월 연납 할인 23,780원이 2배 넘게 커요."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://financialdiary.co.kr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "자동차세 연납 계산기",
+            "item": "https://financialdiary.co.kr/apps/car-tax-calculator/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="ct-header">
+    <div class="ct-header-inner">
+      <a href="../../" class="ct-back">← 블로그로 돌아가기</a>
+      <button id="theme-toggle" class="theme-toggle ct-theme-toggle" type="button" aria-label="테마 전환"></button>
+    </div>
+  </header>
+
+  <main class="ct-main" id="main-content">
+    <div class="ct-intro">
+      <h1 class="ct-title">🚗 자동차세 연납 계산기</h1>
+      <p class="ct-subtitle">1월에 한 번에 내면 얼마를 아끼는지, 언제까지 내야 하는지 바로 알려 드려요</p>
+    </div>
+
+    <details class="ct-guide" open>
+      <summary>이렇게 사용하세요</summary>
+      <ol class="ct-guide-steps">
+        <li>자동차등록증이나 자동차세 고지서에서 배기량(cc)을 확인해 넣으세요. 전기·수소차는 "전기·수소차"를 고르세요.</li>
+        <li>처음 등록한 연도를 고르세요. 3년차부터 세금이 매년 5%씩 줄어요.</li>
+        <li>연납할 달을 고르면 낼 금액과 할인액이 바로 나와요. 아래 표에서 다른 달과 비교해 보세요.</li>
+      </ol>
+    </details>
+
+    <form class="ct-form" id="ct-form" novalidate onsubmit="return false;">
+      <fieldset class="ct-field">
+        <legend class="ct-label">차 종류</legend>
+        <div class="ct-segment-options">
+          <input type="radio" name="ct-type" id="ct-type-cc" value="cc" checked>
+          <label for="ct-type-cc">배기량 있는 차</label>
+          <input type="radio" name="ct-type" id="ct-type-ev" value="ev">
+          <label for="ct-type-ev">전기·수소차</label>
+        </div>
+      </fieldset>
+
+      <div class="ct-field" id="ct-cc-field">
+        <label for="ct-cc" class="ct-label">배기량</label>
+        <div class="ct-input-wrap">
+          <input type="text" id="ct-cc" class="ct-input" inputmode="numeric" autocomplete="off" value="1,999" aria-describedby="ct-cc-hint ct-cc-note">
+          <span class="ct-unit" aria-hidden="true">cc</span>
+        </div>
+        <p class="ct-hint" id="ct-cc-hint"></p>
+        <div class="ct-quick" role="group" aria-label="배기량 빠르게 입력">
+          <button type="button" class="ct-chip" data-cc="998">998cc</button>
+          <button type="button" class="ct-chip" data-cc="1598">1,598cc</button>
+          <button type="button" class="ct-chip" data-cc="1999">1,999cc</button>
+          <button type="button" class="ct-chip" data-cc="2497">2,497cc</button>
+          <button type="button" class="ct-chip" data-cc="3342">3,342cc</button>
+        </div>
+        <p class="ct-hint ct-hint-left" id="ct-cc-note">하이브리드차는 엔진 배기량으로 넣으세요.</p>
+      </div>
+
+      <div class="ct-field">
+        <label for="ct-year" class="ct-label">최초 등록 연도</label>
+        <select id="ct-year" class="ct-select" aria-describedby="ct-year-hint"></select>
+        <p class="ct-hint ct-hint-left" id="ct-year-hint"></p>
+      </div>
+
+      <fieldset class="ct-field">
+        <legend class="ct-label">연납 시기</legend>
+        <div class="ct-segment-options ct-period-options">
+          <input type="radio" name="ct-period" id="ct-period-jan" value="jan" checked>
+          <label for="ct-period-jan">1월</label>
+          <input type="radio" name="ct-period" id="ct-period-mar" value="mar">
+          <label for="ct-period-mar">3월</label>
+          <input type="radio" name="ct-period" id="ct-period-jun" value="jun">
+          <label for="ct-period-jun">6월</label>
+          <input type="radio" name="ct-period" id="ct-period-sep" value="sep">
+          <label for="ct-period-sep">9월</label>
+        </div>
+        <p class="ct-hint ct-hint-left" id="ct-period-hint" aria-live="polite"></p>
+      </fieldset>
+
+      <details class="ct-extra">
+        <summary>가정 바꾸기 (예금 금리)</summary>
+        <div class="ct-field ct-extra-body">
+          <label for="ct-rate" class="ct-label">비교할 예금 금리 (연)</label>
+          <div class="ct-input-wrap">
+            <input type="text" id="ct-rate" class="ct-input" inputmode="decimal" autocomplete="off" value="3" aria-describedby="ct-rate-hint">
+            <span class="ct-unit" aria-hidden="true">%</span>
+          </div>
+          <p class="ct-hint ct-hint-left" id="ct-rate-hint">0~10% 사이, 소수 둘째 자리까지 넣을 수 있어요. 이자소득세 15.4%를 뺀 세후 이자로 비교해요.</p>
+        </div>
+      </details>
+    </form>
+
+    <section class="ct-result" id="ct-result" aria-live="polite" aria-labelledby="ct-result-title">
+      <h2 class="ct-result-title" id="ct-result-title">결과</h2>
+      <p class="ct-error" id="ct-error" hidden></p>
+      <div id="ct-result-body">
+        <div class="ct-total">
+          <p class="ct-big" id="ct-big">-</p>
+          <p class="ct-sub" id="ct-sub"></p>
+        </div>
+
+        <dl class="ct-rows">
+          <div class="ct-row"><dt id="ct-out-base-label">자동차세</dt><dd id="ct-out-base">-</dd></div>
+          <div class="ct-row"><dt id="ct-out-reduction-label">차령 경감</dt><dd id="ct-out-reduction">-</dd></div>
+          <div class="ct-row"><dt>지방교육세 (30%)</dt><dd id="ct-out-edu">-</dd></div>
+          <div class="ct-row ct-row-line"><dt>연 세액 합계</dt><dd id="ct-out-total">-</dd></div>
+          <div class="ct-row"><dt>연납 공제 (교육세 포함)</dt><dd id="ct-out-discount">-</dd></div>
+          <div class="ct-row ct-row-strong"><dt>낼 금액</dt><dd id="ct-out-pay">-</dd></div>
+        </dl>
+
+        <h3 class="ct-sub-title">언제 내면 얼마일까요</h3>
+        <table class="ct-table">
+          <caption class="ct-visually-hidden">연납 시기별 할인액과 낼 금액</caption>
+          <thead>
+            <tr><th scope="col">연납 시기</th><th scope="col">할인액</th><th scope="col">낼 금액</th></tr>
+          </thead>
+          <tbody id="ct-period-body"></tbody>
+        </table>
+
+        <div class="ct-box">
+          <h3 class="ct-box-title">예금에 두는 것과 비교하면</h3>
+          <p class="ct-box-text" id="ct-deposit-text"></p>
+          <p class="ct-box-sub" id="ct-deposit-sub"></p>
+        </div>
+
+        <div class="ct-box">
+          <h3 class="ct-box-title">다음 할 일</h3>
+          <ol class="ct-steps" id="ct-steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <p class="ct-disclaimer">
+      ※ 2027년 지방세법 표준세율과 연납 이자율 5%를 기준으로 계산한 참고용 금액이에요. 지자체 조례, 차령 계산 방식, 끝전 처리에 따라 실제 고지액과 몇십 원에서 몇천 원 다를 수 있으니 위택스·이택스 화면 금액을 기준으로 하세요. 입력한 값은 저장하거나 전송하지 않아요.
+    </p>
+
+    <section class="ct-explain" aria-labelledby="ct-explain-title">
+      <h2 class="ct-explain-title" id="ct-explain-title">이렇게 계산해요</h2>
+      <p class="ct-explain-lead">지방세법 표준세율과 연납 이자율 연 5%로 아래 순서대로 계산해요.</p>
+      <ol class="ct-explain-steps">
+        <li><strong>자동차세</strong> 배기량 × cc당 세액(1,000cc 이하 80원, 1,600cc 이하 140원, 넘으면 200원). 전기·수소차는 1년 10만 원.</li>
+        <li><strong>차령 경감</strong> 3년차부터 매년 5%씩, 12년차에 50%까지.</li>
+        <li><strong>지방교육세</strong> 자동차세의 30%.</li>
+        <li><strong>연납 공제</strong> 원 미만 버림.<span class="ct-formula">1월 연세액 × 334 ÷ 365 × 5%</span><span class="ct-formula">3월 연세액 × 275 ÷ 365 × 5%</span><span class="ct-formula">6월 2기분 × 5%</span><span class="ct-formula">9월 2기분 × 92 ÷ 184 × 5%</span></li>
+      </ol>
+      <div class="ct-example">
+        <p class="ct-example-title"><strong>예시</strong> 1,999cc, 차령 2년 이하, 1월 연납</p>
+        <dl class="ct-example-rows">
+          <div class="ct-example-row"><dt>자동차세</dt><dd>1,999 × 200 = <strong>399,800원</strong></dd></div>
+          <div class="ct-example-row"><dt>연 세액</dt><dd>399,800 + 119,940 = <strong>519,740원</strong></dd></div>
+          <div class="ct-example-row"><dt>공제</dt><dd>399,800 × 334 ÷ 365 × 5% = <strong>18,292원</strong></dd></div>
+          <div class="ct-example-row"><dt>낼 금액</dt><dd>381,508 + 114,452 = <strong>495,960원</strong></dd></div>
+          <div class="ct-example-row"><dt>할인</dt><dd>519,740 − 495,960 = <strong>23,780원</strong></dd></div>
+        </dl>
+      </div>
+      <p class="ct-explain-sub"><strong>실제 고지액과 다를 수 있어요</strong></p>
+      <ul class="ct-explain-notes">
+        <li>지방교육세는 공제한 뒤의 자동차세에 30%를 다시 매겨요. 그래서 할인액은 공제액보다 30% 커요.</li>
+        <li>차령은 2027년 − 처음 등록한 연도 + 1로 단순하게 셈해요. 하반기에 등록한 차는 실제 차령 셈법이 다를 수 있어요.</li>
+        <li>영업용·승합·화물차와 해가 바뀐 뒤 새로 등록한 차의 일할 계산은 넣지 않았어요.</li>
+      </ul>
+    </section>
+
+    <section class="ct-faq" aria-labelledby="ct-faq-title">
+      <h2 class="ct-faq-title" id="ct-faq-title">자주 묻는 질문</h2>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">자동차세 연납 할인율은 2027년에 얼마인가요?</summary>
+        <p class="ct-faq-a">이자율은 연 5%예요. 1월 16~31일에 내면 1년치 세금의 약 4.57%, 3월은 약 3.77%, 6월은 2.5%, 9월은 1.25%를 덜 내요.</p>
+      </details>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">1,999cc 차는 1월에 연납하면 얼마를 내나요?</summary>
+        <p class="ct-faq-a">차령 2년 이하라면 교육세 포함 연 세액 519,740원에서 23,780원을 빼고 495,960원을 내요. 차령이 3년 이상이면 세금이 더 줄어요.</p>
+      </details>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">전기차 자동차세는 얼마이고 연납 할인도 받나요?</summary>
+        <p class="ct-faq-a">전기·수소차는 1년 10만 원에 교육세 3만 원을 더해 13만 원이에요. 1월에 연납하면 5,948원을 덜 내고 124,052원을 내요.</p>
+      </details>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">차가 오래되면 자동차세가 줄어드나요?</summary>
+        <p class="ct-faq-a">배기량으로 세금을 매기는 차는 3년차부터 매년 5%씩 줄고 12년차에 50%까지 줄어요. 1,999cc 차가 차령 5년이면 연 세액이 441,779원이에요.</p>
+      </details>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">연납 신청은 어디서 하나요?</summary>
+        <p class="ct-faq-a">위택스에서 하고, 서울에 등록된 차는 서울시 이택스에서 해요. 시·군·구청 세무 부서에서도 할 수 있어요. 2027년 1월 31일은 일요일이니 미리 내세요.</p>
+      </details>
+      <details class="ct-faq-item">
+        <summary class="ct-faq-q">연납 대신 그 돈을 예금에 두면 더 이득 아닌가요?</summary>
+        <p class="ct-faq-a">1,999cc 차의 반년 세액을 연 3% 예금에 둔다고 가정하면 세후 이자는 약 8,794원이에요. 1월 연납 할인 23,780원이 2배 넘게 커요.</p>
+      </details>
+    </section>
+
+    <p class="ct-related">관련 글: <a href="../../posts/2026-car-tax-annual-prepayment-guide.html">자동차세 연납 할인 2027, 1월 16~31일에 한 번에 내면 1년치의 약 4.57%를 덜 냅니다</a> · <a href="../../posts/2026-december-money-deadlines.html">12월 돈 마감 정리, 종부세 15일·연금저축과 에너지바우처 31일까지 날짜순으로 챙기세요</a></p>
+  </main>
+
+  <script src="../../js/theme.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="자동차세 연납 계산기 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="0.55" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.5" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 배경 타일 -->
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#bg)"/>
+  <path d="M116 0h280a116 116 0 0 1 116 116v40C400 210 112 210 0 156v-40A116 116 0 0 1 116 0z" fill="url(#shine)"/>
+
+  <!-- 그림자 -->
+  <ellipse cx="236" cy="440" rx="196" ry="24" fill="#134e4a" opacity="0.35"/>
+
+  <!-- 1월 달력 -->
+  <g transform="rotate(-6 150 160)">
+    <rect x="80" y="92" width="144" height="140" rx="20" fill="#134e4a" opacity="0.3" transform="translate(6 10)"/>
+    <rect x="80" y="92" width="144" height="140" rx="20" fill="#ffffff"/>
+    <path d="M80 112a20 20 0 0 1 20-20h104a20 20 0 0 1 20 20v22H80z" fill="#0f766e"/>
+    <rect x="110" y="78" width="14" height="32" rx="7" fill="#e2e8f0"/>
+    <rect x="180" y="78" width="14" height="32" rx="7" fill="#e2e8f0"/>
+    <text x="152" y="210" text-anchor="middle" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" font-size="62" font-weight="900" fill="#115e59">1월</text>
+  </g>
+
+  <!-- 승용차 옆모습 -->
+  <g>
+    <path d="M60 372v-46c0-16 10-28 26-31l46-9 42-48c10-11 22-16 36-16h102c14 0 26 6 34 17l34 46 40 8c18 4 30 18 30 36v43c0 10-8 18-18 18H78c-10 0-18-8-18-18z" fill="#134e4a" opacity="0.3" transform="translate(6 10)"/>
+    <path d="M60 372v-46c0-16 10-28 26-31l46-9 42-48c10-11 22-16 36-16h102c14 0 26 6 34 17l34 46 40 8c18 4 30 18 30 36v43c0 10-8 18-18 18H78c-10 0-18-8-18-18z" fill="url(#car)"/>
+    <!-- 창문 -->
+    <path d="M152 286l34-38c6-7 13-10 22-10h46v48z" fill="#0f766e"/>
+    <path d="M272 238h40c8 0 15 4 20 10l28 38h-88z" fill="#0f766e"/>
+    <!-- 전조등·후미등 -->
+    <rect x="410" y="318" width="26" height="14" rx="7" fill="#fde68a"/>
+    <rect x="66" y="318" width="18" height="14" rx="7" fill="#fb7185"/>
+    <!-- 문 손잡이 -->
+    <rect x="232" y="306" width="28" height="8" rx="4" fill="#94a3b8"/>
+    <rect x="320" y="306" width="28" height="8" rx="4" fill="#94a3b8"/>
+    <!-- 바퀴 -->
+    <circle cx="136" cy="390" r="40" fill="#1f2937"/>
+    <circle cx="136" cy="390" r="17" fill="#e2e8f0"/>
+    <circle cx="364" cy="390" r="40" fill="#1f2937"/>
+    <circle cx="364" cy="390" r="17" fill="#e2e8f0"/>
+  </g>
+
+  <!-- 금색 동전 + % -->
+  <circle cx="392" cy="168" r="76" fill="#134e4a" opacity="0.3" transform="translate(6 10)"/>
+  <circle cx="392" cy="168" r="76" fill="url(#gold)"/>
+  <circle cx="392" cy="168" r="60" fill="none" stroke="#fef3c7" stroke-width="6" opacity="0.8"/>
+  <text x="392" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="900" fill="#78350f">%</text>
+</svg>
