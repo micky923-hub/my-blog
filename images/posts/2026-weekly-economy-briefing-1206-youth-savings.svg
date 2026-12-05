@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d">
+  <title id="t">청년미래적금 월 50만 원 3년 납입 시 유형별 정부기여금</title>
+  <desc id="d">청년미래적금에 월 50만 원씩 3년, 1,800만 원을 넣는다고 가정하고 발표된 비율을 그대로 적용하면 정부기여금은 일반형 6% 108만 원, 기존 우대형 12% 216만 원, 상향된 우대형 15% 270만 원, 지방 중소기업 재직자 25% 450만 원입니다. 이자는 따로 붙습니다.</desc>
+  <rect x="0" y="0" width="560" height="470" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">우대형 기여금이 커져요</text>
+    <text x="32" y="88" font-size="17" fill="#475569">월 50만 원 × 36개월 = 1,800만 원 넣을 때</text>
+
+    <text x="32" y="136" font-size="17" font-weight="700" fill="#334155">일반형 6%</text>
+    <rect x="32" y="148" width="72" height="40" rx="8" fill="#94a3b8"/>
+    <text x="116" y="175" font-size="20" font-weight="800" fill="#334155">108만 원</text>
+
+    <text x="32" y="224" font-size="17" font-weight="700" fill="#334155">우대형 12% (지금까지)</text>
+    <rect x="32" y="236" width="144" height="40" rx="8" fill="#60a5fa"/>
+    <text x="188" y="263" font-size="20" font-weight="800" fill="#1e3a8a">216만 원</text>
+
+    <text x="32" y="312" font-size="17" font-weight="700" fill="#334155">우대형 15% (3차부터)</text>
+    <rect x="32" y="324" width="180" height="40" rx="8" fill="#2563eb"/>
+    <text x="224" y="351" font-size="20" font-weight="800" fill="#1e3a8a">270만 원</text>
+
+    <text x="32" y="400" font-size="17" font-weight="700" fill="#334155">지방 중소기업 재직 25%</text>
+    <rect x="32" y="412" width="300" height="40" rx="8" fill="#ea580c"/>
+    <text x="344" y="439" font-size="20" font-weight="800" fill="#9a3412">450만 원</text>
+  </g>
+</svg>

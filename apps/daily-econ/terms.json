@@ -1611,6 +1611,29 @@
       "checkYear": 2026,
       "addedAt": "2026-12-03",
       "addedBy": "routine"
+    },
+    {
+      "id": "unclaimed-retirement-pension",
+      "term": "미청구 퇴직연금",
+      "category": "연금",
+      "level": 1,
+      "short": "회사가 문을 닫는 등의 이유로 직원이 찾아가지 못하고 금융회사에 남아 있는 퇴직연금",
+      "lines": [
+        "회사가 갑자기 폐업하면 퇴직연금을 받지 못한 채 지나갈 수 있어요.",
+        "그 돈은 사라지지 않고 회사 밖 금융회사에 그대로 보관돼요.",
+        "본인이 조회해서 청구하면 돌려받을 수 있어요."
+      ],
+      "example": "예전 직장이 문을 닫았다면 계좌정보통합관리서비스에서 내 몫이 남아 있는지 조회해 볼 수 있어요.",
+      "quiz": {
+        "statement": "회사가 폐업하면 직원이 찾아가지 않은 퇴직연금은 사라진다.",
+        "answer": false,
+        "explain": "금융회사에 그대로 남아 있어요. 9월 말 기준 1,710억 원이 주인을 기다리고 있어요."
+      },
+      "post": "2026-weekly-economy-briefing-1206",
+      "postLabel": "이번 주 경제 브리핑 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-06",
+      "addedBy": "routine"
     }
   ]
 }
