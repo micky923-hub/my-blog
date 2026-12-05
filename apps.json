@@ -8,6 +8,14 @@
     "shortTitle": "연말정산"
   },
   {
+    "path": "apps/car-tax-calculator/",
+    "emoji": "🚗",
+    "title": "자동차세 연납 계산기",
+    "description": "배기량(또는 전기차)과 등록 연도만 넣으면 교육세 포함 연 세액과 1월·3월·6월·9월 연납 할인액, 같은 돈을 예금에 둔 이자와의 차이까지 바로 알려줘요.",
+    "icon": "apps/car-tax-calculator/icon.svg",
+    "shortTitle": "자동차세"
+  },
+  {
     "path": "apps/salary-net-calculator/",
     "emoji": "💵",
     "title": "연봉 실수령액 계산기",

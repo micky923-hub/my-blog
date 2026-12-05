@@ -55,7 +55,8 @@
       "apps/pension-tax-calculator/",
       "apps/rent-tax-credit-calculator/",
       "apps/salary-net-calculator/",
-      "apps/inheritance-gift-tax-calculator/"
+      "apps/inheritance-gift-tax-calculator/",
+      "apps/car-tax-calculator/"
     ]
   },
   {

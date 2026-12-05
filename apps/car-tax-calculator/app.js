@@ -388,7 +388,7 @@ function calculate(input) {
     if (endW === '토') payDay = p.endDay - 1;
     if (endW === '일') payDay = p.endDay - 2;
     var items = [
-      p.label + ' 16일(' + weekday(y, p.month, 16) + ')부터 위택스에 접속하세요. 서울에 등록된 차는 서울시 이택스에서 해요.',
+      p.label + ' 16일부터 위택스에서 신고할 수 있어요. 서울에 등록된 차는 서울시 이택스에서 해요.',
       '차가 여러 대면 차마다 연납 신고를 하고, 신고한 금액을 바로 내세요.',
       payDay !== p.endDay
         ? y + '년 ' + p.month + '월 ' + p.endDay + '일은 ' + endW + '요일이니 ' + p.month + '월 ' + payDay + '일(' + weekday(y, p.month, payDay) + ')까지 끝내세요. 실제 마감일은 위택스·이택스 공고로 확인하세요.'
@@ -464,7 +464,7 @@ function calculate(input) {
       var opt = document.createElement('option');
       opt.value = String(y);
       opt.textContent = y + '년';
-      if (y === 2025) opt.selected = true;
+      if (y === R.CT_TAX_YEAR - 1) opt.selected = true; // 기본: 차령 2년(경감 없음), FAQ·블로그 1,999cc 495,960원과 같게
       yearSelect.appendChild(opt);
     }
   }
