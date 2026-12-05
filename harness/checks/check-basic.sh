@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# 원본: 블루엠 표준 하네스 v0.13.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+# 원본: 블루엠 표준 하네스 v0.15.2 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 # 블루엠 하네스 1층 기본 검사
-# 저장소에 올라갈 파일(git이 추적하는 파일)에서 비밀 정보·민감 파일·큰 파일을 찾는다.
+# 저장소에 올라갈 파일(git이 추적하는 파일)에서 비밀 정보·민감 파일·주민번호·휴대폰 번호·큰 파일을 찾는다.
 # 사용: bash harness/checks/check-basic.sh   (저장소 맨 위에서 실행)
 set -uo pipefail
 
@@ -44,7 +44,23 @@ for f in "${files[@]}"; do
   fi
 done
 
-echo "4) 5MB가 넘는 파일"
+echo "4) 진짜처럼 보이는 휴대폰 번호"
+# 가짜 번호(010-0000-xxxx, 010-1234-5678)는 통과. 늘 건너뛸 파일은 harness.config.json "privacy": {"phoneIgnore": ["경로 앞부분"]}
+phone_re='(^|[^0-9])01[016789]-[0-9]{3,4}-[0-9]{4}([^0-9]|$)'
+fake_re='01[016789]-0000-[0-9]{4}|010-1234-5678'
+phone_ignore=""
+[ -f harness.config.json ] && phone_ignore="$(python3 -c 'import json;print("\n".join((json.load(open("harness.config.json")).get("privacy") or {}).get("phoneIgnore") or []))' 2>/dev/null)"
+for f in "${files[@]}"; do
+  case "$f" in harness/checks/*) continue;; esac
+  skip=""; while IFS= read -r p; do [ -n "$p" ] && case "$f" in "$p"*) skip=1;; esac; done <<<"$phone_ignore"
+  [ -n "$skip" ] && continue
+  n="$(grep -IEo "$phone_re" "$f" 2>/dev/null | grep -Ev "$fake_re" | head -1)"
+  if [ -n "$n" ]; then
+    say_fail "$f (휴대폰 번호가 있음. 시험·예시는 010-0000-0000 같은 가짜 번호로, 회사 공개 번호면 privacy.phoneIgnore)"
+  fi
+done
+
+echo "5) 5MB가 넘는 파일"
 for f in "${files[@]}"; do
   size=$(wc -c <"$f")
   if [ "$size" -gt 5242880 ]; then
@@ -52,7 +68,7 @@ for f in "${files[@]}"; do
   fi
 done
 
-echo "5) .gitignore에 _workspace/가 있는지"
+echo "6) .gitignore에 _workspace/가 있는지"
 if ! grep -qxE '/?_workspace/?\*?' .gitignore 2>/dev/null; then
   say_fail ".gitignore에 _workspace/ 줄이 없음"
 fi
