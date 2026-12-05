@@ -2956,6 +2956,18 @@ a:focus-visible {
   .font-toggle-knob {
     top: 8px;
   }
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+  .post-meta .post-byline {
+    padding: 10px 0;
+  }
+  .start-path-link {
+    display: inline-block;
+    padding: 0.5rem 0;
+  }
   .tag-link,
   .pre-footer-tag {
     display: inline-flex !important;
