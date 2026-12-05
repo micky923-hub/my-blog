@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 원본: 블루엠 표준 하네스 v0.15.2 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+# 원본: 블루엠 표준 하네스 v0.15.3 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 # 블루엠 하네스 1층: 개발 착수 관문 (F-022, 대표 결정 2026-11-20 decisions/2026-11-20-dev-docs-process.md)
 #   요구정의서(R-) → 기능정의서(F-) → 프로그램 설계서(일감 D-)를 대표가 승인한 뒤 개발한다.
 #   1) 설계서 승인: harness.config.json의 devDocs.design 에 적은 문서(이 저장소 안)가 "상태: … 승인 (YYYY-MM-DD" 인지
@@ -38,8 +38,21 @@ while IFS= read -r f; do
   fi
 done < <(cfg design)
 
+# 하네스 설치본만 바꾼 PR(다시 설치)은 기능 개발이 아니라서 번호 검사를 건너뛴다 (F-035, v0.15.3)
+#   설치본: harness/, .claude/skills/bluem-*, .claude/agents/bluem-*, .github/workflows/bluem-*
+#   PR에서만 본다(GITHUB_BASE_REF). 기준 브랜치를 못 받으면 건너뛰지 않고 평소대로 검사한다.
+installed_only() {
+  [ -n "${GITHUB_BASE_REF:-}" ] || return 1
+  git fetch -q --depth=1 origin "$GITHUB_BASE_REF" 2>/dev/null || return 1
+  local files; files="$(git diff --name-only FETCH_HEAD HEAD 2>/dev/null)" || return 1
+  [ -n "$files" ] || return 1
+  ! printf '%s\n' "$files" | grep -Ev '^(harness/|\.claude/(skills|agents)/bluem-|\.github/workflows/bluem-)' | grep -q .
+}
+
 # 2) PR 제목·본문의 번호
-if [ -n "${BLUEM_PR_TITLE:-}${BLUEM_PR_BODY:-}" ]; then
+if [ -n "${BLUEM_PR_TITLE:-}${BLUEM_PR_BODY:-}" ] && installed_only; then
+  echo "  하네스 설치본만 바뀐 PR(다시 설치): 번호 검사 건너뜀"
+elif [ -n "${BLUEM_PR_TITLE:-}${BLUEM_PR_BODY:-}" ]; then
   text="${BLUEM_PR_TITLE:-}
 ${BLUEM_PR_BODY:-}"
   small="$(cfg small)"
