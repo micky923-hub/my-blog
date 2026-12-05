@@ -1,0 +1,830 @@
+/* ==============================
+   자동차세 연납 계산기 (ct-)
+   색상은 블로그 css/style.css 의 CSS 변수만 사용한다(새 hex 색 없음).
+   ============================== */
+
+:root {
+    --ct-radius: 10px;
+  --ct-touch: 44px;
+}
+
+/* ---------- Header ---------- */
+
+.ct-header {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.75rem 0;
+}
+
+.ct-header-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ct-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--ct-touch);
+  font-weight: 600;
+}
+
+.ct-theme-toggle {
+  min-width: var(--ct-touch);
+  min-height: var(--ct-touch);
+}
+
+/* ---------- Layout ---------- */
+
+.ct-main {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+}
+
+.ct-intro {
+  margin-bottom: 1.25rem;
+}
+
+.ct-title {
+  font-size: 1.5rem;
+  line-height: 1.35;
+  margin: 0 0 0.25rem;
+  color: var(--color-text);
+  word-break: keep-all;
+}
+
+.ct-subtitle {
+  margin: 0;
+  color: var(--color-text-secondary);
+  word-break: keep-all;
+}
+
+/* ---------- Guide ---------- */
+
+.ct-guide {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  padding: 0 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.ct-guide summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: var(--ct-touch);
+  display: flex;
+  align-items: center;
+  list-style-position: inside;
+}
+
+.ct-guide summary::-webkit-details-marker {
+  margin-right: 0.4rem;
+}
+
+.ct-guide[open] summary {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ct-guide-steps,
+.ct-guide-terms {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+}
+
+.ct-guide-steps li,
+.ct-guide-terms li {
+  margin-bottom: 0.3rem;
+  word-break: keep-all;
+}
+
+.ct-guide-heading {
+  margin: 0.75rem 0 0;
+}
+
+/* ---------- Form ---------- */
+
+.ct-form {
+  margin-bottom: 1.5rem;
+}
+
+.ct-chip:focus-visible,
+.ct-input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.ct-field {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+
+.ct-label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  padding: 0;
+  color: var(--color-text);
+}
+
+.ct-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ct-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0.5rem 3.5rem 0.5rem 0.9rem;
+  font: inherit;
+  font-size: 1.125rem; /* 16px 이상: iOS 자동 확대 방지 */
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ct-input:focus {
+  border-color: var(--color-accent);
+}
+
+.ct-input[aria-invalid="true"] {
+  border-color: var(--color-text);
+}
+
+.ct-unit {
+  position: absolute;
+  right: 0.9rem;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.ct-hint {
+  margin: 0.3rem 0 0;
+  min-height: 1.5em;
+  text-align: right;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.ct-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.ct-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: var(--ct-touch);
+  padding: 0 0.75rem;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-tag-text);
+  background: var(--color-tag-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ct-chip:hover {
+  border-color: var(--color-accent);
+}
+
+/* ---------- Segmented radios ---------- */
+
+.ct-segment-options {
+  display: flex;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  padding: 4px;
+  gap: 4px;
+}
+
+.ct-segment-options input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+
+.ct-segment-options label {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: var(--ct-touch);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.25rem 0.35rem;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  word-break: keep-all;
+}
+
+.ct-segment-options input:checked + label {
+  background: var(--color-bg);
+  color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+
+.ct-segment-options input:focus-visible + label {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Result ---------- */
+
+.ct-result {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  padding: 1rem 1.1rem 1.1rem;
+}
+
+.ct-result-title {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: var(--color-text);
+}
+
+.ct-rows {
+  margin: 0;
+}
+
+.ct-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+}
+
+.ct-row dt {
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+.ct-row dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.ct-total {
+  margin-top: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+}
+
+.ct-total-label {
+  align-self: flex-start;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ct-big {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.ct-error {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid var(--color-text);
+  border-radius: 6px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-weight: 600;
+  word-break: keep-all;
+}
+
+.ct-error::before {
+  content: "⚠ ";
+  color: var(--color-text);
+}
+
+.ct-disclaimer {
+  margin: 0.9rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  word-break: keep-all;
+}
+
+@media (min-width: 600px) {
+  .ct-title {
+    font-size: 1.75rem;
+  }
+  .ct-big {
+    font-size: 2rem;
+  }
+}
+
+/* ---------- 이렇게 계산해요 / 자주 묻는 질문 / 관련 글 ---------- */
+
+.ct-explain,
+.ct-faq {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  padding: 1rem;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  word-break: keep-all;
+  color: var(--color-text);
+}
+
+.ct-explain-title,
+.ct-faq-title {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: var(--color-text);
+}
+
+.ct-explain-lead {
+  margin: 0 0 0.5rem;
+  color: var(--color-text-secondary);
+}
+
+.ct-explain-steps,
+.ct-explain-notes {
+  margin: 0.5rem 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.ct-explain-steps li,
+.ct-explain-notes li {
+  margin-bottom: 0.4rem;
+}
+
+.ct-formula {
+  display: block;
+  margin-top: 0.25rem;
+  padding: 0.2rem 0.5rem;
+  border-left: 3px solid var(--color-accent);
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.ct-example {
+  background: var(--color-tag-bg);
+  border-radius: var(--ct-radius);
+  padding: 0.75rem 0.9rem;
+  margin: 0.75rem 0;
+}
+
+.ct-example-title {
+  margin: 0 0 0.4rem;
+  color: var(--color-text);
+}
+
+.ct-example-title strong {
+  color: var(--color-tag-text);
+}
+
+.ct-example-rows {
+  margin: 0;
+}
+
+.ct-example-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.3rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.ct-example-row:first-child {
+  border-top: 0;
+}
+
+.ct-example-row dt {
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+.ct-example-row dd {
+  margin: 0;
+  min-width: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.ct-explain-sub {
+  margin: 0.75rem 0 0;
+}
+
+.ct-explain-notes {
+  margin-bottom: 0;
+  color: var(--color-text-secondary);
+}
+
+.ct-faq {
+  padding-bottom: 0.25rem;
+}
+
+.ct-faq-item {
+  border-top: 1px solid var(--color-border);
+}
+
+.ct-faq-q {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: var(--ct-touch);
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0;
+  list-style-position: inside;
+}
+
+.ct-faq-q::-webkit-details-marker {
+  margin-right: 0.4rem;
+}
+
+.ct-faq-q:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.ct-faq-item[open] .ct-faq-q {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ct-faq-a {
+  margin: 0.5rem 0 1rem;
+  color: var(--color-text);
+}
+
+.ct-related {
+  margin: 1.25rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  word-break: keep-all;
+}
+
+.ct-related a {
+  color: var(--color-accent);
+}
+
+/* FAQ 질문 앞 펼침 표시: summary가 flex라 기본 삼각형(::marker)이 보이지 않아 직접 그린다 */
+.ct-faq-q {
+  list-style: none;
+}
+
+.ct-faq-q::-webkit-details-marker {
+  display: none;
+}
+
+.ct-faq-q::before {
+  content: "▸";
+  flex-shrink: 0;
+  width: 1.1em;
+  color: var(--color-accent);
+}
+
+.ct-faq-item[open] .ct-faq-q::before {
+  content: "▾";
+}
+
+/* ---------- 자동차세 계산기 전용 ---------- */
+
+.ct-hint-left {
+  text-align: left;
+  min-height: 0;
+}
+
+.ct-select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  font-size: 1.125rem;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+}
+
+.ct-select:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.ct-field[hidden] {
+  display: none;
+}
+
+/* 가정 바꾸기 */
+.ct-extra {
+  border: 1px dashed var(--color-border);
+  border-radius: var(--ct-radius);
+  padding: 0 1rem;
+}
+
+.ct-extra summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: var(--ct-touch);
+  display: flex;
+  align-items: center;
+  color: var(--color-accent);
+  list-style: none;
+  word-break: keep-all;
+}
+
+.ct-extra summary::-webkit-details-marker {
+  display: none;
+}
+
+.ct-extra summary::before {
+  content: "▸";
+  flex-shrink: 0;
+  width: 1.1em;
+}
+
+.ct-extra[open] summary::before {
+  content: "▾";
+}
+
+.ct-extra summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.ct-extra-body {
+  margin: 0.5rem 0 1rem;
+}
+
+/* 큰 숫자 */
+.ct-total {
+  margin: 0 0 0.75rem;
+  padding: 0 0 0.75rem;
+  border-top: 0;
+  border-bottom: 1px solid var(--color-border);
+  align-items: flex-start;
+}
+
+.ct-big {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: left;
+  word-break: keep-all;
+}
+
+.ct-big {
+  line-height: 1.5;
+}
+
+.ct-big strong {
+  font-size: 1.9rem;
+  white-space: nowrap;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.ct-sub {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  word-break: keep-all;
+}
+
+.ct-sub strong {
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.ct-row dt {
+  flex-shrink: 1;
+  min-width: 0;
+  word-break: keep-all;
+}
+
+.ct-row dd {
+  flex-shrink: 0;
+  max-width: 55%;
+}
+
+.ct-row-line {
+  border-top: 1px solid var(--color-border);
+  margin-top: 0.25rem;
+  padding-top: 0.5rem;
+}
+
+.ct-row-line dt,
+.ct-row-strong dt {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.ct-row-strong dd {
+  color: var(--color-accent);
+  font-size: 1.15rem;
+}
+
+/* 시기별 비교표 */
+.ct-sub-title,
+.ct-box-title {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ct-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ct-table th,
+.ct-table td {
+  padding: 0.5rem 0.3rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.ct-table thead th {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.ct-table th:first-child {
+  text-align: left;
+  width: 38%;
+}
+
+.ct-table tbody th {
+  font-weight: 500;
+  color: var(--color-text);
+  word-break: keep-all;
+}
+
+.ct-row-selected th,
+.ct-row-selected td {
+  font-weight: 800;
+  color: var(--color-accent);
+  background: var(--color-tag-bg);
+}
+
+.ct-row-past th,
+.ct-row-past td {
+  opacity: 0.55;
+}
+
+.ct-tag {
+  display: inline-block;
+  margin-top: 0.15rem;
+  padding: 0 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--color-tag-text);
+  background: var(--color-tag-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ct-tag-past {
+  color: var(--color-text-secondary);
+  background: var(--color-surface);
+}
+
+.ct-table tbody th .ct-tag {
+  display: table;
+}
+
+.ct-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* 예금 비교 · 다음 할 일 */
+.ct-box {
+  margin-top: 1rem;
+  padding: 0.1rem 1rem 0.85rem;
+  background: var(--color-tag-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--ct-radius);
+  color: var(--color-text);
+}
+
+.ct-box .ct-box-title {
+  margin-top: 0.75rem;
+  color: var(--color-tag-text);
+}
+
+.ct-box-text {
+  margin: 0;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.ct-box-text strong {
+  color: var(--color-accent);
+}
+
+.ct-box-sub {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  word-break: keep-all;
+}
+
+.ct-box-sub:empty {
+  display: none;
+}
+
+.ct-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.ct-steps li {
+  margin-bottom: 0.3rem;
+}
+
+.ct-error[hidden],
+#ct-result-body[hidden] {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .ct-big strong {
+    font-size: 2.2rem;
+  }
+}
+
+/* 320px 같은 좁은 화면: 금액이 한 줄에 들어가게 */
+@media (max-width: 359px) {
+  .ct-table {
+    font-size: 0.8rem;
+  }
+  .ct-table th,
+  .ct-table td {
+    padding: 0.45rem 0.15rem;
+  }
+  .ct-table th:first-child {
+    width: 34%;
+  }
+  .ct-result {
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+  }
+}
