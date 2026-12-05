@@ -1,4 +1,4 @@
-// 원본: 블루엠 표준 하네스 v0.13.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+// 원본: 블루엠 표준 하네스 v0.15.2 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 // 블루엠 하네스 청소 검사 (가비지 컬렉션): 시간이 지나며 쌓인 것을 찾아 목록으로 낸다. 아무것도 지우지 않는다.
 //   1) 문서와 실제가 달라짐: 안내서(*.md)에 `백틱`으로 적은 파일·폴더가 없음, `npm run 이름`의 이름이 package.json에 없음
 //   2) 규칙 위반: 관문(gate.sh)을 저장소 전체에 돌린 결과 (바꾼 것이 없어도 돈다)
@@ -129,6 +129,9 @@ for (const f of tracked.filter((f) => TEXT.test(f) && !SKIP.test(f) && !f.endsWi
   fs.readFileSync(f, "utf8").split("\n").forEach((l, i) => { if (/\b(TODO|FIXME|XXX|HACK)\b/.test(l)) todos.push(`${f}:${i + 1} ${l.trim().slice(0, 80)}`); });
 }
 
+// 남은 작업 메모: 브랜치에서만 쓰는 work-notes.md가 기본 브랜치에 들어와 있음 (1층 규칙 "기억")
+const notes = tracked.filter((f) => path.basename(f).toLowerCase() === "work-notes.md");
+
 // ---------- 보고서 ----------
 say(`# 청소 보고서 (${today})`);
 say();
@@ -144,6 +147,7 @@ else { for (const l of gate.lines) say(`- ${l}`); total += gate.lines.length || 
 say();
 section("안 쓰는 것 같은 사진·파일", unusedImg, "코드에서 이름을 조합해 부르는 경우가 있으니 확인 후 지운다");
 section("머지가 끝난 원격 브랜치", merged, "지워도 내용은 기본 브랜치에 남아 있다. 지우는 것은 대표 승인 후");
+section("남은 작업 메모 (work-notes.md)", notes, "남길 내용은 CLAUDE.md로 옮기고 지운다");
 section("TODO·FIXME 표시", todos, "끝난 것은 지우고, 남은 일은 팀 보드로 옮긴다");
 say(`합계: 청소 후보 ${total}건`);
 

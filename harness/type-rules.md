@@ -1,4 +1,4 @@
-<!-- 원본: 블루엠 표준 하네스 v0.13.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치. -->
+<!-- 원본: 블루엠 표준 하네스 v0.15.2 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치. -->
 # 2층 홈페이지 규칙 (homepage)
 
 ## 페이지 기본
@@ -56,6 +56,7 @@
 * 자동 배포 워크플로의 배포 단계 앞에 `bash harness/checks/gate.sh`를 넣는다. 예시: 하네스 원본의 `types/homepage/examples/deploy-cloudflare-pages.yml`.
 * 배포 과정에서 이미 빌드했다면 `bash harness/checks/gate.sh --skip-build`로 검사만 돌린다.
 * `bluem-homepage-gate` 워크플로는 PR에서 미리 알려 주고 스크린샷을 남기는 용도다. 이것만으로는 배포가 멈추지 않는다.
+* GitHub Actions 시간을 아끼려고 화면 검사(스크린샷)는 PR에서만, 화면에 영향 있는 파일이 바뀐 때만 돈다. 기본 브랜치에 바로 올린 것은 관문(`gate.sh`)만 돈다. 그래서 작업은 브랜치에서 모아 PR로 올린다. 같은 브랜치에 연달아 올리면 앞의 검사는 취소된다.
 
 # 2층 운영 미디어 규칙 (media)
 
