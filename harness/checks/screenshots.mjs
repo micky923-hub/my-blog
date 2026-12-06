@@ -1,4 +1,4 @@
-// 원본: 블루엠 표준 하네스 v0.15.4 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+// 원본: 블루엠 표준 하네스 v0.15.5 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 // 블루엠 하네스 2층 화면 검사: 언어 × 페이지 × 기기 스크린샷
 // harness.config.json의 siteDir을 작은 서버로 띄우고 Playwright로 찍는다.
 // 결과: _workspace/screenshots/{언어}-{페이지}-{기기}.png  (GitHub에 올라가지 않음)
@@ -60,7 +60,9 @@ for (const deviceName of config.devices ?? ["mobile", "desktop"]) {
         if (r.status() >= 400 && !ignorePaths.some((x) => p.startsWith(x))) broken.push(`${r.status()} ${p}`);
       });
       tab.on("pageerror", (e) => broken.push(`스크립트 오류: ${e.message}`));
-      await tab.goto(origin + urlPath, { waitUntil: "networkidle" });
+      // 페이지 자체가 다 뜰 때까지 기다리고, 바깥 서버(영상 썸네일·다른 사이트 자료)가 늦으면 15초까지만 더 기다린다
+      await tab.goto(origin + urlPath, { waitUntil: "load" });
+      await tab.waitForLoadState("networkidle", { timeout: 15000 }).catch(() => console.log(`  [참고] ${label}: 바깥 서버 응답이 늦어 15초 뒤 그대로 찍음`));
       // 휴대폰·태블릿에서 가로 스크롤이 생기는지
       const overflow = await tab.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       if (deviceName !== "desktop" && overflow > 1) broken.push(`가로 스크롤 ${overflow}px`);
