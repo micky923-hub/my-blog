@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d">
+  <title id="t">2027년 노인일자리 신청부터 활동까지 순서</title>
+  <desc id="d">지역 모집공고를 확인하고, 12월 24일 전에 신청하고, 12월 중순부터 2027년 1월 초 사이에 선발 결과를 통보받은 뒤 2027년 활동을 시작합니다.</desc>
+  <rect x="0" y="0" width="560" height="500" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">신청부터 활동까지</text>
+    <text x="32" y="88" font-size="17" fill="#475569">지역마다 접수 기간이 다릅니다</text>
+
+    <line x1="58" y1="130" x2="58" y2="440" stroke="#93c5fd" stroke-width="4"/>
+
+    <circle cx="58" cy="140" r="16" fill="#2563eb"/>
+    <text x="58" y="146" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="90" y="138" font-size="19" font-weight="800" fill="#0f172a">주소지 모집공고 확인</text>
+    <text x="90" y="164" font-size="16" fill="#475569">노인일자리 여기 · 행정복지센터</text>
+
+    <circle cx="58" cy="230" r="16" fill="#2563eb"/>
+    <text x="58" y="236" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="90" y="228" font-size="19" font-weight="800" fill="#0f172a">신청서 내기</text>
+    <text x="90" y="254" font-size="16" fill="#b91c1c" font-weight="700">전국 모집 11월 27일 ~ 12월 24일</text>
+
+    <circle cx="58" cy="320" r="16" fill="#2563eb"/>
+    <text x="58" y="326" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="90" y="318" font-size="19" font-weight="800" fill="#0f172a">선발 결과 통보</text>
+    <text x="90" y="344" font-size="16" fill="#475569">12월 중순 ~ 2027년 1월 초</text>
+
+    <circle cx="58" cy="410" r="16" fill="#16a34a"/>
+    <text x="58" y="416" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="90" y="408" font-size="19" font-weight="800" fill="#0f172a">2027년 활동 시작</text>
+    <text x="90" y="434" font-size="16" fill="#475569">공익활동형 11개월 · 역량활용형 10개월</text>
+  </g>
+</svg>
