@@ -3,6 +3,7 @@
   "siteDir": "dist",
   "buildCommand": "npm install --no-audit --no-fund && npm run build",
   "branches": ["main"],
+  "deployGateBranches": ["main"],
   "launched": true,
   "languages": { "ko": "" },
   "pages": ["", "about", "posts/2026-jeonse-fraud-prevention-checklist", "apps/savings-calculator/"],
