@@ -455,6 +455,13 @@ var SCENARIOS = [
       assert.ok(/평년보다 많이 비싸요/.test(html));
       assert.ok(/평년보다 많이 싸요/.test(html));
     } },
+  { name: 'KAMIS 당일 가격 모두 "-" → 전날 시세', args: ['--weather-fixture', f('kma-ok.json'), '--prices-fixture', f('kamis-today-blank.json')].concat(NOPREV),
+    check: function (r) {
+      assert.strictEqual(r.data.prices.origin, 'api');
+      assert.strictEqual(r.data.prices.surveyDate, '2026-10-08');
+      assert.ok(r.data.prices.items.some(function (x) { return x.today !== null; }));
+      assert.ok(/당일 가격이 모두 "-" → 전날로/.test(r.log));
+    } },
   { name: 'KAMIS 인증 실패(900) → 즉시 중단·이전 시세', args: ['--weather-fixture', f('kma-ok.json'), '--prices-fixture', f('kamis-auth-fail.json')].concat(PREV),
     check: function (r) {
       assert.strictEqual(r.data.prices.origin, 'previous-deploy');
