@@ -178,4 +178,4 @@ image: https://images.unsplash.com/photo-1516307365426-bea591f05011?w=800&h=400&
 ---
 
 > 📅 **함께 보면 좋은 글**  
-> 국민연금을 언제부터 받을지는 [국민연금 조기수령 vs 연기수령](/posts/2026-national-pension-claim-strategy.html)에서, 빈 가입 기간을 채우는 법은 [국민연금 추납·임의가입으로 연금 늘리는 법](/posts/2026-national-pension-voluntary-payment-guide.html)에서 보세요. 집을 연금으로 바꾸는 방법은 [주택연금 가입조건과 수령액](/posts/2026-reverse-mortgage-pension-guide.html), 은퇴 뒤 건강보험료는 [건강보험료 줄이는 법](/posts/2026-health-insurance-premium-saving-guide.html)에 정리했습니다.
+> 국민연금을 언제부터 받을지는 [국민연금 조기수령 vs 연기수령](/posts/2026-national-pension-claim-strategy.html)에서, 빈 가입 기간을 채우는 법은 [국민연금 추납·임의가입으로 연금 늘리는 법](/posts/2026-national-pension-voluntary-payment-guide.html)에서 보세요. 집을 연금으로 바꾸는 방법은 [주택연금 가입조건과 수령액](/posts/2026-reverse-mortgage-pension-guide.html), 은퇴 뒤 건강보험료는 [건강보험료 줄이는 법](/posts/2026-health-insurance-premium-saving-guide.html)에 정리했습니다. 기초연금을 받는다면 [노인일자리 신청 방법 2027](/posts/2026-senior-job-program-2027-application-guide.html)에서 월 29만 원 공익활동형도 함께 확인하세요.

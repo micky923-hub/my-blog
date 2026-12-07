@@ -1634,6 +1634,29 @@
       "checkYear": 2026,
       "addedAt": "2026-12-06",
       "addedBy": "routine"
+    },
+    {
+      "id": "senior-public-interest-activity",
+      "term": "노인공익활동(공익활동형 노인일자리)",
+      "category": "연금",
+      "level": 1,
+      "short": "기초연금을 받는 65세 이상 어르신이 지역사회 공익 활동을 하고 활동비를 받는 노인일자리",
+      "lines": [
+        "노노케어나 보육시설 돕기처럼 지역에 필요한 일을 하는 노인일자리예요.",
+        "기초연금을 받는 65세 이상이면 신청할 수 있어요.",
+        "2027년에는 한 달 30시간 활동하고 월 29만 원을 11개월 받아요."
+      ],
+      "example": "부모님 주소지 행정복지센터나 노인일자리 여기에서 모집공고를 찾아 신청할 수 있어요.",
+      "quiz": {
+        "statement": "노인공익활동은 60세만 넘으면 누구나 신청할 수 있다.",
+        "answer": false,
+        "explain": "기초연금을 받는 65세 이상이 대상이에요. 60세 이상은 공동체사업단 같은 다른 유형을 보면 돼요."
+      },
+      "post": "2026-senior-job-program-2027-application-guide",
+      "postLabel": "노인일자리 신청 방법 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-07",
+      "addedBy": "routine"
     }
   ]
 }

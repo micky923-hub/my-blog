@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d">
+  <title id="t">2027년 노인일자리 유형별 한 해 받는 돈</title>
+  <desc id="d">공익활동형은 월 29만 원씩 11개월로 한 해 319만 원, 역량활용형은 월 77만 원씩 10개월로 한 해 770만 원, 부부가 함께 공익활동형에 참여하면 한 해 638만 원입니다.</desc>
+  <rect x="0" y="0" width="560" height="470" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">한 해 받는 돈 (2027년)</text>
+    <text x="32" y="88" font-size="17" fill="#475569">월 금액 × 활동 개월 수</text>
+
+    <text x="32" y="140" font-size="18" font-weight="700" fill="#0f172a">공익활동형 · 월 29만 원 × 11개월</text>
+    <rect x="32" y="154" width="166" height="34" rx="8" fill="#22c55e"/>
+    <text x="210" y="178" font-size="19" font-weight="800" fill="#166534">319만 원</text>
+    <text x="32" y="214" font-size="16" fill="#475569">한 달 30시간 · 시간당 약 9,667원</text>
+
+    <text x="32" y="270" font-size="18" font-weight="700" fill="#0f172a">부부 둘 다 공익활동형</text>
+    <rect x="32" y="284" width="331" height="34" rx="8" fill="#16a34a"/>
+    <text x="375" y="308" font-size="19" font-weight="800" fill="#166534">638만 원</text>
+    <text x="32" y="344" font-size="16" fill="#475569">두 분 모두 선발되면 월 58만 원</text>
+
+    <text x="32" y="396" font-size="18" font-weight="700" fill="#0f172a">역량활용형 · 월 77만 원 × 10개월</text>
+    <rect x="32" y="410" width="400" height="34" rx="8" fill="#0ea5e9"/>
+    <text x="444" y="434" font-size="19" font-weight="800" fill="#075985">770만 원</text>
+  </g>
+</svg>
