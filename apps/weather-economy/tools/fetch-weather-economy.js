@@ -577,6 +577,8 @@ async function kamisRequest(opts, regday, category) {
 /** 부류 하나: 오늘부터 하루씩 거슬러 최대 7일. 반환 {regday, rows} | {stop:true} | null */
 async function fetchCategory(opts, category) {
   var label = CATEGORY_NAMES[category] + '(' + category + ')';
+  var defs = app.WE_ITEMS.filter(function (d) { return d.category === category; });
+  var firstOk = null; // 품목은 왔지만 당일 가격(dpr1)이 모두 "-"인 첫 응답(끝까지 못 찾으면 이걸 쓴다)
   for (var i = 0; i < MAX_PRICE_DAYS; i++) {
     var regday = app.addDays(opts.today, -i);
     var got;
@@ -590,10 +592,19 @@ async function fetchCategory(opts, category) {
     var c = classifyKamisResponse(got.body);
     if (c.kind === 'ok') {
       log('prices', label + ' p_regday ' + regday + ' → ' + got.label + ', 000, 품목 ' + c.rows.length + '줄');
-      return { regday: regday, rows: c.rows };
+      var hasPrice = pickItems(c.rows, defs).some(function (r) { return r.item && r.item.today !== null; });
+      if (hasPrice) return { regday: regday, rows: c.rows };
+      // 조사 전(아침·주말·휴일)에는 품목만 오고 당일 가격이 모두 "-"다 → 전날로
+      log('prices', label + ' p_regday ' + regday + ' → 당일 가격이 모두 "-" → 전날로');
+      if (!firstOk) firstOk = { regday: regday, rows: c.rows };
+      continue;
     }
     log('prices', label + ' p_regday ' + regday + ' → ' + got.label + ', ' + c.reason + (c.kind === 'next' ? ' → 전날로' : ' → 즉시 중단'));
     if (c.kind === 'stop') return { stop: true };
+  }
+  if (firstOk) {
+    log('prices', label + ' ' + MAX_PRICE_DAYS + '일 동안 당일 가격 없음 → 첫 응답(' + firstOk.regday + ') 사용');
+    return firstOk;
   }
   log('prices', label + ' ' + MAX_PRICE_DAYS + '일 동안 데이터 없음');
   return null;

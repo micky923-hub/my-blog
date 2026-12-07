@@ -1604,6 +1604,7 @@ function buildIndex(posts) {
     + '        </div>\n'
     + '      </div>\n'
     + '    </div>\n'
+    + (heroHtml ? '    <p class="list-note">맨 위 카드에 소개한 글은 이 목록에서 빼고 보여 드려요. 검색하면 함께 나와요.</p>\n' : '')
     + '    <div id="post-grid" class="post-grid view-list">\n'
     + cardsHtml
     + '    </div>\n'

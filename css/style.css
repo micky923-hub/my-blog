@@ -2943,6 +2943,13 @@ a:focus-visible {
   margin: -0.25rem 0 0.75rem;
 }
 
+/* 홈 전체 글 목록 안내: 오늘 카드에 나온 글은 목록에서 뺀다(#67) */
+.list-note {
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  margin: -0.4rem 0 0.9rem;
+}
+
 /* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 40px 이상으로 (2026-12-04 점검) */
 @media (max-width: 640px) {
   .keyword-btn,
@@ -2967,6 +2974,14 @@ a:focus-visible {
   .start-path-link {
     display: inline-block;
     padding: 0.5rem 0;
+  }
+  .start-path-label {
+    display: inline-block;
+    padding: 0.4rem 0;
+  }
+  .post-toc li a {
+    display: block;
+    padding: 0.45rem 0;
   }
   .tag-link,
   .pre-footer-tag {
