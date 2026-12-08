@@ -221,4 +221,4 @@ image: https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&h=400&
 ---
 
 > 🐷 **노후 소득을 함께 채우세요: [연금저축·IRP 세액공제 계산기 →](/apps/pension-tax-calculator/)**  
-> 주택연금 전까지 공백을 메울 연금저축·IRP, 올해 넣으면 얼마를 돌려받는지 바로 계산해 드려요.
+> 주택연금 전까지 공백을 메울 연금저축·IRP, 올해 넣으면 얼마를 돌려받는지 바로 계산해 드려요. 65세 이상 부모님의 생활비를 보태는 방법은 [노인일자리 신청 방법 2027](/posts/2026-senior-job-program-2027-application-guide.html)에 정리했어요.

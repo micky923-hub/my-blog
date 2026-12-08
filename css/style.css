@@ -2950,12 +2950,12 @@ a:focus-visible {
   margin: -0.4rem 0 0.9rem;
 }
 
-/* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 40px 이상으로 (2026-12-04 점검) */
+/* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 44px 이상으로 (2026-12-04·12-08 점검) */
 @media (max-width: 640px) {
   .keyword-btn,
   .sort-toggle,
   .theme-toggle {
-    min-height: 40px;
+    min-height: 44px;
   }
   .font-toggle {
     height: 40px;
@@ -2966,18 +2966,25 @@ a:focus-visible {
   .back-link {
     display: inline-flex;
     align-items: center;
-    min-height: 40px;
+    min-height: 44px;
   }
   .post-meta .post-byline {
     padding: 10px 0;
   }
   .start-path-link {
     display: inline-block;
-    padding: 0.5rem 0;
+    padding: 0.7rem 0;
   }
   .start-path-label {
     display: inline-block;
-    padding: 0.4rem 0;
+    padding: 0.55rem 0;
+  }
+  .page-btn {
+    min-width: 44px;
+    height: 44px;
+  }
+  .pre-footer-col a {
+    padding: 12px 0;
   }
   .post-toc li a {
     display: block;
@@ -2987,6 +2994,6 @@ a:focus-visible {
   .pre-footer-tag {
     display: inline-flex !important;
     align-items: center;
-    min-height: 40px;
+    min-height: 44px;
   }
 }
