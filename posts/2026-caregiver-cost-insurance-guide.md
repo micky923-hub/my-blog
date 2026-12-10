@@ -197,4 +197,4 @@ image: https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=800&h=400&
 ---
 
 > 📊 **직접 계산해 보세요**  
-> 간병 통장을 매달 얼마씩 모으면 얼마가 되는지 [적금·예금 이자 계산기](/apps/savings-calculator/)로 확인할 수 있어요. 함께 읽으면 좋은 글: [실손보험 청구 가이드](/posts/2026-medical-insurance-claim-guide.html), [종신보험 vs 정기보험](/posts/2026-term-life-insurance-guide.html), [40대 노후 준비 시작하기](/posts/2026-forties-retirement-planning-guide.html)
+> 간병 통장을 매달 얼마씩 모으면 얼마가 되는지 [적금·예금 이자 계산기](/apps/savings-calculator/)로 확인할 수 있어요. 함께 읽으면 좋은 글: [실손보험 청구 가이드](/posts/2026-medical-insurance-claim-guide.html), [종신보험 vs 정기보험](/posts/2026-term-life-insurance-guide.html), [40대 노후 준비 시작하기](/posts/2026-forties-retirement-planning-guide.html). 희귀질환으로 간병비가 든다면 [희귀질환 의료비 지원 2027](/posts/2026-rare-disease-medical-cost-support-2027-guide.html)에서 간병비 지원 조건을 확인하세요.

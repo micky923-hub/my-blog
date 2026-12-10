@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d">
+  <title id="t">부양의무자 기준이 빠지는 질환 수, 2027~2029년</title>
+  <desc id="d">희귀질환자 의료비 지원사업의 부양의무자 가구 소득·재산 기준은 2027년 극희귀·염색체·특수항목 지원 질환 799개, 2028년 전체 희귀질환으로 누적 1,465개, 2029년 중증난치질환 24개를 더해 지원 대상 1,489개 질환 모두에서 없어집니다.</desc>
+  <rect x="0" y="0" width="560" height="470" rx="22" fill="#f5f3ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">부양의무자 기준 폐지 순서</text>
+    <text x="32" y="88" font-size="17" fill="#475569">기준이 빠지는 질환 수(누적)</text>
+
+    <text x="32" y="142" font-size="18" font-weight="700" fill="#0f172a">2027년 · 1단계</text>
+    <rect x="32" y="156" width="215" height="36" rx="8" fill="#a78bfa"/>
+    <text x="259" y="181" font-size="19" font-weight="800" fill="#5b21b6">799개</text>
+    <text x="32" y="220" font-size="16" fill="#475569">극희귀 537 · 염색체 120 · 특수항목 142</text>
+
+    <text x="32" y="274" font-size="18" font-weight="700" fill="#0f172a">2028년 · 2단계</text>
+    <rect x="32" y="288" width="394" height="36" rx="8" fill="#8b5cf6"/>
+    <text x="438" y="313" font-size="19" font-weight="800" fill="#5b21b6">1,465개</text>
+    <text x="32" y="352" font-size="16" fill="#475569">전체 희귀질환(666개 추가)</text>
+
+    <text x="32" y="406" font-size="18" font-weight="700" fill="#0f172a">2029년 · 3단계</text>
+    <rect x="32" y="420" width="400" height="36" rx="8" fill="#6d28d9"/>
+    <text x="444" y="445" font-size="19" font-weight="800" fill="#5b21b6">1,489개</text>
+  </g>
+</svg>

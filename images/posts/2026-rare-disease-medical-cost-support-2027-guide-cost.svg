@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 450" role="img" aria-labelledby="t d">
+  <title id="t">한 달 급여 진료비 100만 원일 때 본인부담 비교</title>
+  <desc id="d">질병관리청 자료의 비율로 단순 계산하면, 한 달 급여 진료비 100만 원 가운데 산정특례만 받으면 건강보험이 93만 원을 내고 본인부담은 약 7만 원입니다. 희귀질환자 의료비 지원 대상자가 되면 이 7만 원도 지원받아 본인부담은 0원입니다.</desc>
+  <rect x="0" y="0" width="560" height="450" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">급여 진료비 100만 원이면</text>
+    <text x="32" y="88" font-size="17" fill="#475569">질병관리청 자료 비율(93% · 7%)로 단순 계산</text>
+
+    <text x="32" y="142" font-size="18" font-weight="700" fill="#0f172a">산정특례만 받을 때</text>
+    <rect x="32" y="156" width="434" height="36" rx="8" fill="#93c5fd"/>
+    <rect x="466" y="156" width="62" height="36" rx="8" fill="#f97316"/>
+    <text x="48" y="181" font-size="17" font-weight="700" fill="#1e3a8a">건강보험 93만 원</text>
+    <text x="32" y="222" font-size="17" fill="#9a3412" font-weight="700">본인부담 약 7만 원 · 한 해 약 84만 원</text>
+
+    <text x="32" y="286" font-size="18" font-weight="700" fill="#0f172a">의료비 지원 대상자가 되면</text>
+    <rect x="32" y="300" width="434" height="36" rx="8" fill="#93c5fd"/>
+    <rect x="466" y="300" width="62" height="36" rx="8" fill="#22c55e"/>
+    <text x="48" y="325" font-size="17" font-weight="700" fill="#1e3a8a">건강보험 93만 원</text>
+    <text x="32" y="366" font-size="17" fill="#166534" font-weight="700">7만 원은 지원사업이 냄 · 본인부담 0원</text>
+
+    <text x="32" y="418" font-size="15" fill="#64748b">비급여 진료비는 계산에 넣지 않았습니다</text>
+  </g>
+</svg>
