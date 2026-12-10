@@ -2950,11 +2950,19 @@ a:focus-visible {
   margin: -0.4rem 0 0.9rem;
 }
 
-/* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 44px 이상으로 (2026-12-04·12-08·12-09 점검) */
+/* 휴대폰: 자주 누르는 작은 버튼의 터치 영역을 44px 이상으로 (2026-12-04·12-08·12-09·12-10 점검) */
 @media (max-width: 640px) {
   .keyword-btn,
   .sort-toggle,
   .theme-toggle {
+    min-height: 44px;
+  }
+  .theme-toggle {
+    min-width: 44px;
+  }
+  .post-toc summary {
+    display: flex;
+    align-items: center;
     min-height: 44px;
   }
   .font-toggle {
