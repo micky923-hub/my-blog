@@ -175,4 +175,4 @@ image: https://images.unsplash.com/photo-1506784365847-bbad939e9335?w=800&h=400&
 ---
 
 > 🧮 **직접 계산해 보세요: [연말정산 환급 계산기 →](/apps/year-end-tax-calculator/)**  
-> 연금저축·IRP를 더 넣으면 환급액이 얼마나 늘어나는지 바로 확인할 수 있어요. 노후 계좌 비교는 [연금저축·IRP 계산기](/apps/pension-tax-calculator/)로 해 보세요.
+> 연금저축·IRP를 더 넣으면 환급액이 얼마나 늘어나는지 바로 확인할 수 있어요. 노후 계좌 비교는 [연금저축·IRP 계산기](/apps/pension-tax-calculator/)로 해 보세요. ISA 만기, 해외주식 손실 정리, 연말 목돈 두는 곳은 [하반기 금융 체크리스트](/posts/2026-money-tips.html)에서 함께 확인하세요.
