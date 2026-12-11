@@ -774,13 +774,13 @@ function cardWeather(wx, today) {
     var city = wx.weather.cities[id];
     var d = city.days.filter(function (x) { return x.date === today; })[0];
     if (d) {
-      lines.push(city.name + ' 오늘 최고 ' + (d.tmx === null ? '–' : edFmtMax(d.tmx, 1) + '℃') + ' / 최저 ' + (d.tmn === null ? '–' : edFmtMax(d.tmn, 1) + '℃') +
+      lines.push(city.name + ' 오늘(' + edDateKo(today) + ') 최고 ' + (d.tmx === null ? '–' : edFmtMax(d.tmx, 1) + '℃') + ' / 최저 ' + (d.tmn === null ? '–' : edFmtMax(d.tmn, 1) + '℃') +
         ' · 강수확률 ' + (d.popMax === null ? '정보 없음' : d.popMax + '%'));
     } else {
       lines.push(city.name + ' 오늘 예보가 아직 없어요');
     }
     if (signals.length) lines.push('날씨 신호: ' + signals.map(function (s) { return ED_SIGNAL_NAMES[s]; }).join(', '));
-    basis.push('기상청 ' + edDateKo(wx.weather.baseDate) + ' ' + Number(wx.weather.baseTime.slice(0, 2)) + '시 발표');
+    basis.push('예보 발표: 기상청 ' + edDateKo(wx.weather.baseDate) + ' ' + Number(wx.weather.baseTime.slice(0, 2)) + '시');
   } else {
     lines.push('날씨 정보를 불러오지 못했어요');
   }
