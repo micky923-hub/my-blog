@@ -598,7 +598,7 @@ test('renderApp: 셋 다 정상 → 7카드, 새 발표 CPI가 맨 위, 스파�
   assert.strictEqual((v.cardsHtml.match(/class="ed-wallet"/g) || []).length, 7);
   assert.ok(/▲|▼/.test(v.cardsHtml));
   assert.ok(/수출입은행 고시 기준/.test(v.cardsHtml));
-  assert.ok(/서울 오늘 최고 25℃ \/ 최저 16℃ · 강수확률 20%/.test(v.cardsHtml));
+  assert.ok(/서울 오늘\(10월 9일\) 최고 25℃ \/ 최저 16℃ · 강수확률 20%/.test(v.cardsHtml));
   assert.ok(/상추 12\.3% ▲ · 대파 8\.6% ▼/.test(v.cardsHtml), '품목 상위 2개');
   assert.ok(v.sources.length === 3 && /ECOS/.test(v.sources[0]), v.sources.join('\n'));
   assert.deepStrictEqual(v.warnings, []);
