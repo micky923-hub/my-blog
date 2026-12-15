@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d">
+  <title id="t">2027년 표준지·표준주택 공시가격 일정</title>
+  <desc id="d">2026년 12월 16일 열람과 의견 접수가 시작되고 2027년 1월 4일 의견 제출이 마감됩니다. 1월 22일 공시한 뒤 2월 22일까지 이의신청을 받고 3월 12일 조정 공시합니다.</desc>
+  <rect x="0" y="0" width="560" height="500" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">공시가격, 날짜만 챙기세요</text>
+    <text x="32" y="88" font-size="17" fill="#475569">표준지·표준주택 · 국토교통부 일정</text>
+    <line x1="52" y1="140" x2="52" y2="436" stroke="#cbd5e1" stroke-width="4"/>
+        <circle cx="52" cy="140" r="14" fill="#2563eb"/>
+    <text x="52" y="146" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="84" y="136" font-size="18" font-weight="800" fill="#0f172a">12월 16일</text>
+    <text x="84" y="162" font-size="17" fill="#334155">열람·의견 접수 시작</text>
+    <circle cx="52" cy="214" r="14" fill="#f97316"/>
+    <text x="52" y="220" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="84" y="210" font-size="18" font-weight="800" fill="#0f172a">2027년 1월 4일</text>
+    <text x="84" y="236" font-size="17" fill="#334155">의견 제출 마감</text>
+    <circle cx="52" cy="288" r="14" fill="#2563eb"/>
+    <text x="52" y="294" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="84" y="284" font-size="18" font-weight="800" fill="#0f172a">1월 22일</text>
+    <text x="84" y="310" font-size="17" fill="#334155">표준 가격 공시</text>
+    <circle cx="52" cy="362" r="14" fill="#f97316"/>
+    <text x="52" y="368" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="84" y="358" font-size="18" font-weight="800" fill="#0f172a">2월 22일</text>
+    <text x="84" y="384" font-size="17" fill="#334155">이의신청 마감</text>
+    <circle cx="52" cy="436" r="14" fill="#16a34a"/>
+    <text x="52" y="442" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="84" y="432" font-size="18" font-weight="800" fill="#0f172a">3월 12일</text>
+    <text x="84" y="458" font-size="17" fill="#334155">이의신청 반영 조정 공시</text>
+  </g>
+</svg>
