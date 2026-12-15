@@ -1703,6 +1703,466 @@
       "checkYear": 2026,
       "addedAt": "2026-12-15",
       "addedBy": "routine"
+    },
+    {
+      "id": "earned-income-tax-credit",
+      "term": "근로장려금",
+      "category": "생활금융",
+      "level": 1,
+      "short": "일은 하지만 소득이 적은 가구에 나라가 주는 지원금",
+      "lines": [
+        "일해서 번 돈이 적은 가구에 세금처럼 돌려주는 지원금이에요.",
+        "단독 가구는 연 소득 400만~900만 원일 때 최대 165만 원을 받아요.",
+        "소득이 그보다 많으면 조금씩 줄어 2,200만 원에서 0원이 돼요."
+      ],
+      "example": "아르바이트로 1년에 800만 원을 번 1인 가구라면 근로장려금 대상인지 확인해 볼 수 있어요.",
+      "quiz": {
+        "statement": "단독 가구 근로장려금은 연 소득 2,200만 원에서 0원이 된다.",
+        "answer": true,
+        "explain": "단독 가구는 400만~900만 원 구간에서 최대 165만 원이고, 2,200만 원에서 0원이 돼요."
+      },
+      "post": "2026-earned-income-tax-credit-guide",
+      "postLabel": "근로장려금 받는 법 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "yellow-umbrella-deduction",
+      "term": "노란우산공제",
+      "category": "세금",
+      "level": 2,
+      "short": "소상공인·자영업자가 넣은 돈을 사업소득에서 빼 주는 공제부금",
+      "lines": [
+        "폐업이나 노후에 대비해 사장님이 매달 모으는 공제예요.",
+        "넣은 돈은 사업소득금액에 따라 연 200만~600만 원까지 소득공제돼요.",
+        "소득공제라서 세율이 높은 사람일수록 줄어드는 세금이 커요."
+      ],
+      "example": "사업소득이 높은 개인사업자는 연말에 남은 공제 한도만큼 넣어 세금을 줄일 수 있어요.",
+      "quiz": {
+        "statement": "노란우산공제는 넣은 돈의 일정 비율을 세금에서 바로 빼 주는 세액공제다.",
+        "answer": false,
+        "explain": "노란우산공제는 소득공제예요. 넣은 돈을 사업소득금액에서 빼 주니 세율이 높을수록 유리해요."
+      },
+      "post": "2026-yellow-umbrella-deduction-guide",
+      "postLabel": "노란우산공제 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "tax-correction-claim",
+      "term": "경정청구",
+      "category": "세금",
+      "level": 2,
+      "short": "이미 낸 세금이 많았을 때 다시 계산해 돌려 달라고 신청하는 것",
+      "lines": [
+        "연말정산에서 빠뜨린 공제가 있으면 나중에라도 세금을 돌려받는 방법이에요.",
+        "법정신고기한(다음 해 5월 31일)부터 5년 안에 신청할 수 있어요.",
+        "2021년 귀속분은 2027년 5월 31일이 마감이에요."
+      ],
+      "example": "3년 전 월세 세액공제를 빠뜨렸다면 지금 홈택스에서 경정청구로 돌려받을 수 있어요.",
+      "quiz": {
+        "statement": "연말정산에서 빠뜨린 공제는 5년 안에 경정청구로 돌려받을 수 있다.",
+        "answer": true,
+        "explain": "법정신고기한부터 5년 안이면 돼요. 2026년 10월 기준 2021~2025년 귀속분이 대상이에요."
+      },
+      "post": "2026-year-end-tax-correction-claim-guide",
+      "postLabel": "경정청구 방법 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "income-recognized-amount",
+      "term": "소득인정액",
+      "category": "연금",
+      "level": 2,
+      "short": "기초연금 같은 복지에서 소득과 재산을 한 달 소득으로 바꿔 합친 금액",
+      "lines": [
+        "월급·연금 같은 소득에 집·예금 같은 재산을 월 금액으로 바꿔 더한 값이에요.",
+        "2026년 기초연금은 단독가구 월 247만 원 이하면 받아요.",
+        "부부가구는 월 395만 2,000원 이하가 기준이에요."
+      ],
+      "example": "부모님 집 공시가격과 예금, 국민연금 수령액을 적으면 소득인정액을 어림할 수 있어요.",
+      "quiz": {
+        "statement": "2026년 기초연금은 단독가구 소득인정액이 월 247만 원 이하면 받는다.",
+        "answer": true,
+        "explain": "단독가구 월 247만 원, 부부가구 월 395만 2,000원 이하가 2026년 기준이에요."
+      },
+      "post": "2026-basic-pension-eligibility-guide",
+      "postLabel": "기초연금 수급 조건 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "one-house-capital-gains-exemption",
+      "term": "1세대 1주택 비과세",
+      "category": "부동산",
+      "level": 2,
+      "short": "집 한 채만 가진 세대가 조건을 채워 팔면 양도소득세를 내지 않는 제도",
+      "lines": [
+        "집이 한 채뿐인 세대가 2년 이상 갖고 있다가 팔면 양도세가 없어요.",
+        "파는 값(양도가액)이 12억 원 이하일 때 그래요.",
+        "12억 원을 넘으면 넘는 부분의 차익에만 세금이 붙어요."
+      ],
+      "example": "이사 계획이 있다면 보유 2년이 언제 채워지는지부터 날짜로 세어 보세요.",
+      "quiz": {
+        "statement": "파는 값이 12억 원을 넘으면 1세대 1주택이어도 차익 전체에 양도세가 붙는다.",
+        "answer": false,
+        "explain": "12억 원을 넘는 부분에 해당하는 차익에만 세금이 붙어요."
+      },
+      "post": "2026-one-house-capital-gains-tax-exemption-guide",
+      "postLabel": "1주택 양도세 비과세 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "inheritance-lump-sum-deduction",
+      "term": "일괄공제(상속)",
+      "category": "세금",
+      "level": 2,
+      "short": "상속세를 계산할 때 상속재산에서 한 번에 빼 주는 5억 원",
+      "lines": [
+        "상속세를 매기기 전에 재산에서 빼 주는 기본 공제예요.",
+        "기초공제 2억 원과 자녀공제 등을 더한 금액과 5억 원 중 큰 쪽을 골라요.",
+        "자녀공제는 1명당 5,000만 원이에요."
+      ],
+      "example": "자녀 둘이 상속받으면 기초공제와 자녀공제 합이 3억 원이라 5억 원 일괄공제를 고르는 게 유리해요.",
+      "quiz": {
+        "statement": "상속세 일괄공제는 5억 원이다.",
+        "answer": true,
+        "explain": "기초공제 2억 원과 자녀공제 등을 더한 금액과 5억 원 중 큰 쪽을 골라요."
+      },
+      "post": "2026-inheritance-tax-deduction-guide",
+      "postLabel": "상속세 공제 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "national-pension-deferred-payment",
+      "term": "추후납부(국민연금)",
+      "category": "연금",
+      "level": 2,
+      "short": "국민연금을 못 낸 과거 기간의 보험료를 나중에 내서 가입 기간을 채우는 것",
+      "lines": [
+        "실직·휴직·경력단절로 못 낸 기간을 지금 돈을 내고 채우는 제도예요.",
+        "10년 미만, 즉 최대 119개월까지 신청할 수 있어요.",
+        "가입 기간이 늘면 받는 연금액도 늘어요."
+      ],
+      "example": "육아로 쉰 3년을 추납하면 그만큼 가입 기간이 늘어나요.",
+      "quiz": {
+        "statement": "국민연금 추후납부는 최대 10년(120개월)까지 신청할 수 있다.",
+        "answer": false,
+        "explain": "10년 미만, 즉 최대 119개월까지예요."
+      },
+      "post": "2026-national-pension-voluntary-payment-guide",
+      "postLabel": "국민연금 추납·임의가입 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "private-pension-1500-limit",
+      "term": "사적연금 1,500만 원 선",
+      "category": "연금",
+      "level": 3,
+      "short": "연금저축·IRP에서 1년에 받는 연금이 낮은 세율로 끝나는 기준 금액",
+      "lines": [
+        "연금저축·IRP에서 받는 연금은 나이에 따라 3.3~5.5% 연금소득세를 내요.",
+        "1년에 받는 사적연금이 1,500만 원 이하면 그 세금으로 끝나요.",
+        "넘으면 16.5% 세금이 붙을 수 있어 나눠 받는 게 좋아요."
+      ],
+      "example": "연금 계좌가 크다면 받는 기간을 늘려 한 해 수령액을 1,500만 원 아래로 맞춰 보세요.",
+      "quiz": {
+        "statement": "사적연금을 1년에 1,500만 원 이하로 받으면 나이별 3.3~5.5% 연금소득세로 끝난다.",
+        "answer": true,
+        "explain": "1,500만 원 이하면 3.3~5.5%로 끝나고, 넘으면 16.5%가 붙을 수 있어요."
+      },
+      "post": "2026-pension-withdrawal-tax-guide",
+      "postLabel": "연금 받을 때 세금 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "isa-pension-transfer",
+      "term": "ISA 만기 연금 이전",
+      "category": "세금",
+      "level": 2,
+      "short": "ISA 만기 자금을 연금계좌로 옮겨 세액공제 한도를 더 받는 방법",
+      "lines": [
+        "ISA가 끝나고 60일 안에 연금저축이나 IRP로 옮기는 거예요.",
+        "옮긴 금액의 10%, 최대 300만 원을 연금 세액공제 한도에 더해 줘요.",
+        "이 300만 원은 기존 연금계좌 한도와 따로 계산해요."
+      ],
+      "example": "ISA 만기 3,000만 원을 연금계좌로 옮기면 추가 공제 300만 원을 꽉 채워요.",
+      "quiz": {
+        "statement": "ISA 만기 자금을 연금계좌로 옮기면 옮긴 금액 전부를 세액공제 한도에 더해 준다.",
+        "answer": false,
+        "explain": "옮긴 금액의 10%, 최대 300만 원만 더해 줘요."
+      },
+      "post": "2026-isa-maturity-pension-transfer-guide",
+      "postLabel": "ISA 만기 연금 이전 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "dynamic-currency-conversion",
+      "term": "원화결제(DCC)",
+      "category": "생활금융",
+      "level": 1,
+      "short": "해외 가맹점에서 현지 통화 대신 원화로 결제하는 방식",
+      "lines": [
+        "해외에서 카드를 쓸 때 원화로 결제하면 편해 보이지만 수수료가 더 붙어요.",
+        "현지 통화 결제보다 약 3~8%의 수수료가 더 나와요.",
+        "출국 전에 카드 앱에서 원화결제 차단을 신청할 수 있어요."
+      ],
+      "example": "해외 쇼핑몰 결제 화면에 KRW와 현지 통화가 함께 보이면 현지 통화를 고르세요.",
+      "quiz": {
+        "statement": "해외 가맹점에서 원화로 결제하면 현지 통화 결제보다 수수료가 더 붙는다.",
+        "answer": true,
+        "explain": "원화결제는 현지 통화 결제보다 약 3~8% 수수료가 더 붙어요."
+      },
+      "post": "2026-overseas-travel-exchange-card-fee-guide",
+      "postLabel": "해외여행 환전·카드 수수료 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "dormant-deposit",
+      "term": "휴면예금",
+      "category": "생활금융",
+      "level": 1,
+      "short": "오래 거래하지 않아 주인이 찾아가지 않은 예금이나 보험금",
+      "lines": [
+        "잊고 지낸 통장이나 보험금이 오래 쉬면 휴면예금이 돼요.",
+        "서민금융진흥원은 2025년에 휴면예금 3,732억 원을 주인에게 돌려줬어요.",
+        "한 건 평균 56만 7,000원이었어요."
+      ],
+      "example": "옛 주소로 만든 통장이 떠오르면 휴면예금 찾아줌에서 조회해 보세요.",
+      "quiz": {
+        "statement": "휴면예금은 일정 기간이 지나면 주인이 다시 찾을 수 없다.",
+        "answer": false,
+        "explain": "서민금융진흥원 휴면예금 찾아줌에서 조회하고 내 계좌로 받을 수 있어요."
+      },
+      "post": "2026-hidden-money-finder-guide",
+      "postLabel": "숨은 돈 찾기 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "integrated-nursing-care-service",
+      "term": "간호·간병통합서비스",
+      "category": "보험",
+      "level": 1,
+      "short": "간호사와 간호조무사가 간병까지 맡고 건강보험이 적용되는 병동",
+      "lines": [
+        "가족이나 간병인 없이 병원 인력이 간병까지 해 주는 병동이에요.",
+        "입원료를 포함해 하루 2만 2,000원 정도만 내요.",
+        "일반 병동에서 입원료와 간병비를 합친 13만 원보다 하루 10만 8,000원 적어요."
+      ],
+      "example": "가족이 입원하면 이 병동이 있는지 먼저 병원에 물어보세요.",
+      "quiz": {
+        "statement": "간호·간병통합서비스 병동은 건강보험이 적용돼 하루 2만 2,000원 정도를 낸다.",
+        "answer": true,
+        "explain": "입원료를 포함해 하루 2만 2,000원 정도예요. 2025년 기준이에요."
+      },
+      "post": "2026-caregiver-cost-insurance-guide",
+      "postLabel": "간병비 줄이는 법 읽기",
+      "checkYear": 2025,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "silson24",
+      "term": "실손24",
+      "category": "보험",
+      "level": 1,
+      "short": "병원·약국 진료 내역을 서류 없이 앱에서 바로 실손보험에 청구하는 서비스",
+      "lines": [
+        "병원에서 서류를 떼지 않고 앱으로 실손보험을 청구하는 서비스예요.",
+        "연계된 병원이면 진료 내역을 고르기만 하면 돼요.",
+        "연계되지 않은 곳이면 금액에 맞는 서류를 받아 보험사 앱에 올려요."
+      ],
+      "example": "병원비를 낸 날 실손24 앱에서 바로 청구하면 영수증을 잃어버릴 일이 없어요.",
+      "quiz": {
+        "statement": "실손24로 청구하려면 병원에서 진단서를 꼭 떼야 한다.",
+        "answer": false,
+        "explain": "연계된 병원이면 앱에서 진료 내역을 고르기만 하면 돼요."
+      },
+      "post": "2026-medical-insurance-claim-guide",
+      "postLabel": "실손보험 청구 방법 읽기",
+      "addedAt": "2026-12-15",
+      "addedBy": "routine",
+      "checkYear": null
+    },
+    {
+      "id": "child-allowance",
+      "term": "아동수당",
+      "category": "생활금융",
+      "level": 1,
+      "short": "아이를 키우는 가정에 매달 주는 현금 지원",
+      "lines": [
+        "아이를 키우는 집에 나라가 매달 주는 돈이에요.",
+        "2026년부터 만 9세 미만으로 넓어졌고 기본 월 10만 원이에요.",
+        "해마다 한 살씩 넓어져 2030년부터는 13세 미만이 받아요."
+      ],
+      "example": "아동수당이 들어오는 날 아이 명의 계좌로 자동이체를 걸어 두면 목돈이 돼요.",
+      "quiz": {
+        "statement": "2026년 아동수당은 만 9세 미만 아이에게 기본 월 10만 원을 준다.",
+        "answer": true,
+        "explain": "2026년부터 만 9세 미만으로 넓어졌고 기본 월 10만 원이에요."
+      },
+      "post": "2026-child-education-fund-guide",
+      "postLabel": "자녀 교육비 마련 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "jeonse-monthly-conversion-rate",
+      "term": "전월세전환율",
+      "category": "부동산",
+      "level": 2,
+      "short": "전세 보증금을 월세로 바꿀 때 1년 월세가 보증금의 몇 %인지 나타낸 비율",
+      "lines": [
+        "보증금 1원을 월세로 바꾸면 1년에 얼마인지 비율로 나타낸 숫자예요.",
+        "1년 치 월세를 보증금 차액으로 나눠 구해요.",
+        "이 비율을 전세대출 금리와 비교하면 어느 쪽이 싼지 보여요."
+      ],
+      "example": "전세 3억 원 집이 보증금 1억 원에 월세 80만 원이면 960만 원 ÷ 2억 원 = 전환율 4.8%예요.",
+      "quiz": {
+        "statement": "전월세전환율은 한 달 월세를 보증금 차액으로 나눠 구한다.",
+        "answer": false,
+        "explain": "1년 치 월세(월세 × 12)를 보증금 차액으로 나눠요."
+      },
+      "post": "2026-jeonse-loan-vs-monthly-rent-guide",
+      "postLabel": "전세대출 vs 월세 읽기",
+      "addedAt": "2026-12-15",
+      "addedBy": "routine",
+      "checkYear": null
+    },
+    {
+      "id": "marriage-tax-credit",
+      "term": "결혼세액공제",
+      "category": "세금",
+      "level": 1,
+      "short": "정해진 기간에 혼인신고한 부부가 연말정산에서 받는 세액공제",
+      "lines": [
+        "2024년 1월 1일부터 2026년 12월 31일 사이 혼인신고한 부부가 받아요.",
+        "한 사람당 50만 원씩 세금이 줄어요.",
+        "맞벌이라면 각자 받아 부부 합계 100만 원이에요."
+      ],
+      "example": "12월에 혼인신고를 하면 올해 연말정산에서 결혼세액공제를 받을 수 있어요.",
+      "quiz": {
+        "statement": "맞벌이 부부는 결혼세액공제를 부부 합계 100만 원까지 받을 수 있다.",
+        "answer": true,
+        "explain": "한 사람당 50만 원씩, 맞벌이라면 합계 100만 원이에요."
+      },
+      "post": "2026-dual-income-couple-tax-saving-guide",
+      "postLabel": "맞벌이 부부 연말정산 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "hometown-love-donation",
+      "term": "고향사랑기부",
+      "category": "세금",
+      "level": 1,
+      "short": "내 주소지가 아닌 지자체에 기부하고 세액공제와 답례품을 받는 제도",
+      "lines": [
+        "내가 사는 곳이 아닌 지역에 기부하는 제도예요.",
+        "10만 원까지는 전액 세액공제로 돌아와요.",
+        "기부액의 30% 이내에서 지역 특산품 같은 답례품도 받아요."
+      ],
+      "example": "12월 31일까지 10만 원을 기부하면 올해 연말정산에서 10만 원이 돌아와요.",
+      "quiz": {
+        "statement": "고향사랑기부는 내가 사는 지자체에 기부해야 세액공제를 받는다.",
+        "answer": false,
+        "explain": "내 주소지가 아닌 지자체에 기부해야 해요. 10만 원까지는 전액 세액공제예요."
+      },
+      "post": "2026-year-end-tax-saving-checklist",
+      "postLabel": "연말 절세 체크리스트 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "energy-voucher",
+      "term": "에너지바우처",
+      "category": "생활금융",
+      "level": 1,
+      "short": "취약계층 가구의 난방비·냉방비를 지원하는 바우처",
+      "lines": [
+        "형편이 어려운 가구의 냉난방비를 나라가 도와주는 제도예요.",
+        "생계·의료·주거·교육급여 수급 가구 가운데 노인·영유아 등이 있는 가구가 대상이에요.",
+        "2026년 신청은 12월 31일까지 주민센터나 복지로에서 해요."
+      ],
+      "example": "이사했거나 가족 수가 바뀌었다면 자동 신청이 안 되니 다시 신청하세요.",
+      "quiz": {
+        "statement": "에너지바우처는 작년에 받았어도 이사했다면 다시 신청해야 한다.",
+        "answer": true,
+        "explain": "주소와 세대원 수가 그대로면 자동 신청되지만, 바뀌었다면 다시 신청해요."
+      },
+      "post": "2026-december-money-deadlines",
+      "postLabel": "12월 돈 마감 정리 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "market-value-reflection-rate",
+      "term": "시세반영률",
+      "category": "부동산",
+      "level": 2,
+      "short": "공시가격이 실제 시세의 몇 %인지 나타낸 비율",
+      "lines": [
+        "나라가 정하는 공시가격이 시세의 얼마만큼인지 보여 주는 비율이에요.",
+        "2027년(안)은 올해와 같은 표준지 65.5%, 표준주택 53.6%예요.",
+        "비율이 그대로면 공시가격은 시세가 오른 만큼만 올라요."
+      ],
+      "example": "시세 10억 원 단독주택이라면 공시가격은 시세보다 낮게 매겨져요.",
+      "quiz": {
+        "statement": "2027년 표준주택 시세반영률은 2026년보다 올랐다.",
+        "answer": false,
+        "explain": "2027년(안)은 올해와 같은 표준지 65.5%, 표준주택 53.6%예요."
+      },
+      "post": "2026-standard-property-price-2027-opinion-guide",
+      "postLabel": "공시가격 열람 2027 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-15",
+      "addedBy": "routine"
+    },
+    {
+      "id": "loan-spread",
+      "term": "가산금리",
+      "category": "대출",
+      "level": 2,
+      "short": "대출 금리에서 기준 금리 위에 은행이 더하는 금리",
+      "lines": [
+        "대출 금리는 기준이 되는 금리에 은행이 붙이는 가산금리를 더해 정해요.",
+        "가산금리는 대출받을 때의 신용 상태로 매겨져요.",
+        "신용이 좋아지면 금리인하요구로 다시 매겨 달라고 할 수 있어요."
+      ],
+      "example": "대출받은 뒤 연봉이 오르거나 승진했다면 은행 앱에서 금리인하요구를 신청해 보세요.",
+      "quiz": {
+        "statement": "가산금리는 대출받을 때의 신용 상태로 매겨진다.",
+        "answer": true,
+        "explain": "그래서 신용 상태가 좋아지면 금리인하요구로 다시 매겨 달라고 할 수 있어요."
+      },
+      "post": "2026-interest-rate-cut-request-guide",
+      "postLabel": "금리인하요구권 읽기",
+      "addedAt": "2026-12-15",
+      "addedBy": "routine",
+      "checkYear": null
     }
   ]
 }
