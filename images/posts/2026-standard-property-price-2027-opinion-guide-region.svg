@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 488" role="img" aria-labelledby="t d">
+  <title id="t">2027년 표준주택 공시가격(안) 시도별 상승률</title>
+  <desc id="d">국토교통부 2026년 12월 15일 발표 기준 2027년 표준주택 공시가격(안) 상승률은 서울 5.45%, 경기 2.59%, 전국 평균 2.83%, 부산 1.76%, 세종 1.48%, 인천 1.36%이고 제주는 -0.84%로 내렸습니다.</desc>
+  <rect x="0" y="0" width="560" height="488" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">표준주택 공시가격 상승률</text>
+    <text x="32" y="88" font-size="17" fill="#475569">2027년(안), 전년 대비 · 국토교통부 12월 15일 발표</text>
+    <line x1="170" y1="120" x2="170" y2="428" stroke="#94a3b8" stroke-width="2"/>
+        <text x="32" y="144" font-size="17" font-weight="700" fill="#0f172a">서울</text>
+    <rect x="170.0" y="124" width="300.0" height="28" rx="6" fill="#2563eb"/>
+    <text x="480.0" y="144" font-size="17" font-weight="700" fill="#0f172a">5.45%</text>
+    <text x="32" y="188" font-size="17" font-weight="700" fill="#0f172a">경기</text>
+    <rect x="170.0" y="168" width="142.6" height="28" rx="6" fill="#2563eb"/>
+    <text x="322.6" y="188" font-size="17" font-weight="700" fill="#0f172a">2.59%</text>
+    <text x="32" y="232" font-size="17" font-weight="700" fill="#0f172a">전국 평균</text>
+    <rect x="170.0" y="212" width="155.8" height="28" rx="6" fill="#f97316"/>
+    <text x="335.8" y="232" font-size="17" font-weight="700" fill="#0f172a">2.83%</text>
+    <text x="32" y="276" font-size="17" font-weight="700" fill="#0f172a">부산</text>
+    <rect x="170.0" y="256" width="96.9" height="28" rx="6" fill="#2563eb"/>
+    <text x="276.9" y="276" font-size="17" font-weight="700" fill="#0f172a">1.76%</text>
+    <text x="32" y="320" font-size="17" font-weight="700" fill="#0f172a">세종</text>
+    <rect x="170.0" y="300" width="81.5" height="28" rx="6" fill="#2563eb"/>
+    <text x="261.5" y="320" font-size="17" font-weight="700" fill="#0f172a">1.48%</text>
+    <text x="32" y="364" font-size="17" font-weight="700" fill="#0f172a">인천</text>
+    <rect x="170.0" y="344" width="74.9" height="28" rx="6" fill="#2563eb"/>
+    <text x="254.9" y="364" font-size="17" font-weight="700" fill="#0f172a">1.36%</text>
+    <text x="32" y="408" font-size="17" font-weight="700" fill="#0f172a">제주</text>
+    <rect x="123.8" y="388" width="46.2" height="28" rx="6" fill="#94a3b8"/>
+    <text x="180.0" y="408" font-size="17" font-weight="700" fill="#0f172a">-0.84%</text>
+    <text x="32" y="464" font-size="15" fill="#64748b">지역 평균입니다. 집마다 오름폭은 다릅니다</text>
+  </g>
+</svg>
