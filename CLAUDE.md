@@ -20,7 +20,7 @@
 * `webapp-cycle`: 새 웹앱 Plan → Build → Review → Embed
 * `routines`: claude.ai 루틴(오전 글 작성·검색엔진 알림) 지침 사본과 고치는 방법
 
-이 저장소는 공개다. 절차서에도 회사 내부 정보(계약·정산·내부 문서 주소)는 쓰지 않는다. 할 일·일정은 노션 "Financial Diary 할 일 목록"에 있다.
+이 저장소는 공개다. 절차서에도 회사 내부 정보(계약·정산·내부 문서 주소)는 쓰지 않는다. 할 일·일정·작업 일지·네이버 요약판 목록은 claude.ai 비공개 아티팩트 "Financial Diary 기록장"에 있다(2026-12-15 노션에서 옮김, 노션은 더 쓰지 않는다). 주소는 Artifact 도구 `list`로 찾고, 읽고 쓰기는 ArtifactData 도구로 한다: `items`(할 일: title·note·due·who 대표/Claude·area·status todo/done·doneAt), `log`(날짜별 일지: date·label·text), `naver`(요약판: order·no·title·posted·blog·note), `archive/notion`(노션 원문 사본, 읽기만). 쓰기 전에 읽어 `if_version`을 붙인다. 사용자가 "기록장 업데이트 해줘"라고 하면 그날 일지 한 건과 할 일 상태를 고친다.
 
 ## 작업 사이클
 사용자가 웹앱 주제를 요청하면 다음 순서로 진행한다.
