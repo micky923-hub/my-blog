@@ -205,4 +205,4 @@ image: https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&h=400&
 ---
 
 > 🏠 **함께 읽으면 좋은 글: [1세대 1주택 양도세 비과세](/posts/2026-one-house-capital-gains-tax-exemption-guide.html)**  
-> 집을 팔 계획이라면 보유·거주 날짜부터 확인하세요. 명의를 나누려면 [증여세 면제 한도 가이드](/posts/2026-gift-tax-exemption-guide.html)를, 집으로 노후 생활비를 마련하려면 [주택연금 가입조건과 수령액](/posts/2026-reverse-mortgage-pension-guide.html)도 함께 보세요.
+> 집을 팔 계획이라면 보유·거주 날짜부터 확인하세요. 명의를 나누려면 [증여세 면제 한도 가이드](/posts/2026-gift-tax-exemption-guide.html)를, 집으로 노후 생활비를 마련하려면 [주택연금 가입조건과 수령액](/posts/2026-reverse-mortgage-pension-guide.html)도 함께 보세요. 내년 공시가격(안)을 열람하고 1월 4일까지 의견을 내는 법은 [공시가격 열람 2027](/posts/2026-standard-property-price-2027-opinion-guide.html)에 정리했습니다.
