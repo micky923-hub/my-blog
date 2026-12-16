@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 원본: 블루엠 표준 하네스 v0.18.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+# 원본: 블루엠 표준 하네스 v0.18.2 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 # 블루엠 하네스 1층: 개발 착수 관문 (F-022, 대표 결정 2026-11-20 decisions/2026-11-20-dev-docs-process.md)
 #   요구정의서(R-) → 기능정의서(F-) → 프로그램 설계서(일감 D-)를 대표가 승인한 뒤 개발한다.
 #   1) 설계서 승인: harness.config.json의 devDocs.design 에 적은 문서(이 저장소 안)가 "상태: … 승인 (YYYY-MM-DD" 인지
@@ -46,6 +46,13 @@ installed_only() {
   git fetch -q --depth=1 origin "$GITHUB_BASE_REF" 2>/dev/null || return 1
   local files; files="$(git diff --name-only FETCH_HEAD HEAD 2>/dev/null)" || return 1
   [ -n "$files" ] || return 1
+  # .gitignore는 설치가 넣는 줄(_workspace·.env·.dev.vars·안내 주석)만 더했을 때만 설치본으로 본다 (F-038, v0.18.2)
+  if printf '%s\n' "$files" | grep -qx '\.gitignore'; then
+    git diff -U0 FETCH_HEAD HEAD -- .gitignore 2>/dev/null | grep -E '^[-+]' | grep -Ev '^(\+\+\+|---) ' \
+      | grep -Evx '\+(# 블루엠 하네스.*|_workspace/\*|!_workspace/README\.md|\.env|\.dev\.vars|)' | grep -q . && return 1
+    files="$(printf '%s\n' "$files" | grep -vx '\.gitignore')"
+    [ -n "$files" ] || return 0
+  fi
   ! printf '%s\n' "$files" | grep -Ev '^(harness/|\.claude/(skills|agents)/bluem-|\.github/workflows/bluem-)' | grep -q .
 }
 
