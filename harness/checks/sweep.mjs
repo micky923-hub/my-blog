@@ -1,4 +1,4 @@
-// 원본: 블루엠 표준 하네스 v0.15.5 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+// 원본: 블루엠 표준 하네스 v0.18.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 // 블루엠 하네스 청소 검사 (가비지 컬렉션): 시간이 지나며 쌓인 것을 찾아 목록으로 낸다. 아무것도 지우지 않는다.
 //   1) 문서와 실제가 달라짐: 안내서(*.md)에 `백틱`으로 적은 파일·폴더가 없음, `npm run 이름`의 이름이 package.json에 없음
 //   2) 규칙 위반: 관문(gate.sh)을 저장소 전체에 돌린 결과 (바꾼 것이 없어도 돈다)
@@ -14,6 +14,8 @@ import { execSync } from "node:child_process";
 const arg = (a) => process.argv.includes(a);
 const sh = (c) => { try { return execSync(c, { stdio: ["ignore", "pipe", "ignore"], maxBuffer: 64 << 20 }).toString(); } catch { return ""; } };
 const root = sh("git rev-parse --show-toplevel").trim();
+// .gitignore에 걸린 경로: 일부러 GitHub에 안 올리는 곳이라 "없는 파일"이 아니다 (F-034)
+const gitIgnored = (p) => { try { execSync(`git check-ignore -q -- ${JSON.stringify(p)}`, { stdio: "ignore" }); return true; } catch { return false; } };
 if (!root) { console.log("git 저장소 안에서 실행하세요."); process.exit(2); }
 process.chdir(root);
 
@@ -72,6 +74,7 @@ for (const d of docs) {
       if (cands.some((c) => fs.existsSync(c.replace(/\/$/, "")))) continue;
       // 빌드하면 생기는 파일·폴더 (예: robots.txt, public/)
       if (buildOut.some((o) => fs.existsSync(path.join(o, p)))) continue;
+      if (cands.some((c) => gitIgnored(c.replace(/\/$/, "")))) continue;   // .gitignore에 걸림 (_workspace/, .env 등)
       docMissing.push(`${d}:${i + 1} \`${p}\``);
     }
     if (pkg) for (const m of line.matchAll(/npm(?:\.cmd)? run ([\w:-]+)/g))
@@ -146,6 +149,7 @@ else if (gate.ok) say("- 관문 통과");
 else { for (const l of gate.lines) say(`- ${l}`); total += gate.lines.length || 1; say("  → 관문이 막는 것부터 고친다"); }
 say();
 section("안 쓰는 것 같은 사진·파일", unusedImg, "코드에서 이름을 조합해 부르는 경우가 있으니 확인 후 지운다");
+if (sh("git rev-parse --is-shallow-repository").trim() === "true") { say("> [알림] 이 사본은 얕은 사본(shallow clone)이라 아래 \"머지가 끝난 원격 브랜치\"가 틀릴 수 있다. `git fetch --unshallow` 뒤 다시 돌리거나 GitHub에서 확인한다 (F-034)."); say(); }
 section("머지가 끝난 원격 브랜치", merged, "지워도 내용은 기본 브랜치에 남아 있다. 지우는 것은 대표 승인 후");
 section("남은 작업 메모 (work-notes.md)", notes, "남길 내용은 CLAUDE.md로 옮기고 지운다");
 section("TODO·FIXME 표시", todos, "끝난 것은 지우고, 남은 일은 팀 보드로 옮긴다");

@@ -1,4 +1,4 @@
-// 원본: 블루엠 표준 하네스 v0.15.5 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
+// 원본: 블루엠 표준 하네스 v0.18.1 (media). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치.
 // 블루엠 하네스 2층 디자인 검사 (바닥선만 본다. 보기 좋은지는 사람이 스크린샷으로 판단)
 //   [막힘] <img>에 alt가 없음 (꾸밈 그림은 alt="")
 //   [알림] 사진 파일이 너무 큼 (기본 500KB, harness.config.json의 design.maxImageKB로 조정)
@@ -9,6 +9,11 @@ import path from "node:path";
 const config = JSON.parse(fs.readFileSync("harness.config.json", "utf8"));
 const siteDir = path.resolve(config.siteDir ?? ".");
 const maxKB = config.design?.maxImageKB ?? 500;
+if (!fs.existsSync(siteDir)) {
+  // 첫 설치 직후처럼 사이트 폴더가 아직 없으면 볼 화면이 없다 (F-031)
+  console.log(`[알림] 사이트 폴더가 아직 없습니다: ${config.siteDir} (harness.config.json의 siteDir). 화면을 만들면 디자인 검사를 합니다.`);
+  process.exit(0);
+}
 const skipDirs = new Set(["node_modules", ".git", "_workspace", "harness", ".github", ".claude"]);
 const IMG = /\.(png|jpe?g|webp|gif|avif)$/i;
 const problems = [], notes = [];
