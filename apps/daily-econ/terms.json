@@ -2163,6 +2163,29 @@
       "addedAt": "2026-12-15",
       "addedBy": "routine",
       "checkYear": null
+    },
+    {
+      "id": "pension-payment-exception",
+      "term": "납부 예외(국민연금)",
+      "category": "연금",
+      "level": 2,
+      "short": "소득이 없는 동안 국민연금 보험료를 내지 않도록 해 주는 제도",
+      "lines": [
+        "학교에 다니거나 군 복무·실직으로 소득이 없을 때 신청해요.",
+        "그 기간에는 보험료를 내지 않아도 가입자로 남아요.",
+        "나중에 소득이 생기면 그 기간을 추납으로 채울 수 있어요."
+      ],
+      "example": "18세에 첫 보험료 이력이 생긴 대학생은 재학 기간을 납부 예외로 두었다가 취업 뒤 추납할 수 있어요.",
+      "quiz": {
+        "statement": "보험료를 한 번도 낸 적 없는 대학생의 재학 기간도 나중에 추납할 수 있다.",
+        "answer": false,
+        "explain": "첫 보험료 이력이 있어야 재학 기간이 납부 예외가 되고, 그래야 추납할 수 있어요."
+      },
+      "post": "2026-youth-first-pension-premium-support-2027-guide",
+      "postLabel": "생애 첫 연금보험료 지원 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-17",
+      "addedBy": "routine"
     }
   ]
 }

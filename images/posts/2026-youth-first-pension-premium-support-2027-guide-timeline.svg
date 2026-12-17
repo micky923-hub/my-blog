@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="t d">
+  <title id="t">청년 생애 첫 연금보험료 지원 일정</title>
+  <desc id="d">국민연금법 개정안은 2026년 4월 23일 국회를 통과했고, 10월 1일 시작한 사전신청은 12월 14일 10만 101명을 넘었고, 2027년 1월 1일 시행되어 2009년생은 생일 달에 첫 보험료 약 4만 1천~4만 2천 원을 지원받습니다. 신청은 27세 전까지 할 수 있습니다.</desc>
+  <rect x="0" y="0" width="560" height="560" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">첫 연금보험료 지원 일정</text>
+    <text x="32" y="88" font-size="17" fill="#475569">보건복지부 발표·국민연금법 제100조의5 기준</text>
+    <line x1="60" y1="124" x2="60" y2="516" stroke="#86efac" stroke-width="4"/>
+    <circle cx="60" cy="134" r="11" fill="#16a34a"/>
+    <text x="88" y="132" font-size="17" font-weight="700" fill="#15803d">2026년 4월 23일</text>
+    <text x="88" y="156" font-size="17" fill="#0f172a">국민연금법 개정안 국회 통과</text>
+    <circle cx="60" cy="206" r="11" fill="#16a34a"/>
+    <text x="88" y="204" font-size="17" font-weight="700" fill="#15803d">2026년 10월 1일</text>
+    <text x="88" y="228" font-size="17" fill="#0f172a">2009년생 사전신청 시작</text>
+    <circle cx="60" cy="278" r="11" fill="#16a34a"/>
+    <text x="88" y="276" font-size="17" font-weight="700" fill="#15803d">2026년 12월 14일</text>
+    <text x="88" y="300" font-size="17" fill="#0f172a">사전신청 10만 101명 돌파</text>
+    <circle cx="60" cy="350" r="13" fill="#f97316"/>
+    <text x="88" y="348" font-size="17" font-weight="800" fill="#c2410c">2027년 1월 1일</text>
+    <text x="88" y="372" font-size="17" font-weight="700" fill="#0f172a">제도 시행, 2009년생부터 적용</text>
+    <circle cx="60" cy="422" r="11" fill="#16a34a"/>
+    <text x="88" y="420" font-size="17" font-weight="700" fill="#15803d">2027년 생일 달</text>
+    <text x="88" y="444" font-size="17" fill="#0f172a">첫 보험료 약 4만 1천~4만 2천 원 지원</text>
+    <circle cx="60" cy="494" r="11" fill="#64748b"/>
+    <text x="88" y="492" font-size="17" font-weight="700" fill="#334155">27세 생일 전까지</text>
+    <text x="88" y="516" font-size="17" fill="#0f172a">늦어도 이때까지 신청 (평생 1회)</text>
+  </g>
+</svg>
