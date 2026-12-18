@@ -615,7 +615,32 @@ function relatedPosts(post, all, tagCount, limit) {
 function authorRef() {
   var ed = config.editor || {};
   if (!ed.name) return { "@type": "Organization", "name": config.author, "url": siteUrl + '/about.html' };
-  return { "@type": "Person", "name": ed.name, "url": siteUrl + '/about.html#editor' };
+  return { "@type": "Person", "@id": siteUrl + '/about.html#editor', "name": ed.name, "url": siteUrl + '/about.html#editor' };
+}
+
+// 소개 페이지 구조화 데이터: AboutPage + 편집 책임자 Person. 소속 보험사 이름은 넣지 않는다(편집 책임자·이해관계 규칙).
+function aboutJsonLd(pageUrl, description) {
+  var ed = config.editor || {};
+  var graph = [{
+    "@type": "AboutPage",
+    "@id": pageUrl + '#page',
+    "url": pageUrl,
+    "name": config.titleKo ? config.titleKo + ' 소개' : '소개',
+    "description": description,
+    "inLanguage": "ko-KR",
+    "isPartOf": { "@id": siteUrl + '/#website' },
+    "about": { "@id": siteUrl + '/#organization' }
+  }];
+  if (ed.name) {
+    var person = authorRef();
+    if (ed.role) person.jobTitle = ed.role;
+    if (ed.credentials) person.description = ed.credentials;
+    if (ed.avatar) person.image = siteUrl + '/' + ed.avatar;
+    person.knowsAbout = ['연금', '세금', '보험', '대출', '저축', '투자'];
+    graph[0].mainEntity = { "@id": person["@id"] };
+    graph.push(person);
+  }
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
 }
 
 // 글 제목 아래 "글 제이슨반(필명)" — 누르면 소개 페이지 편집자 칸으로 간다.
@@ -1325,6 +1350,11 @@ function buildPosts() {
       "url": postUrl,
       "timeRequired": 'PT' + entry.info.minutes + 'M'
     };
+    // 대표가 읽고 머지한 글(reviewed)만 마지막 검토일·검토자를 넣는다
+    if (entry.info.reviewed && (config.editor || {}).name) {
+      article.mainEntityOfPage.lastReviewed = entry.info.reviewed;
+      article.mainEntityOfPage.reviewedBy = { "@id": siteUrl + '/about.html#editor' };
+    }
     if (meta.image) article.image = [meta.image];
     if (meta.tags && meta.tags.length) article.keywords = meta.tags.join(', ');
     var graph = [
@@ -1682,6 +1712,7 @@ function buildStaticPages() {
       title: (meta.title || slug) + ' — ' + config.title,
       description: meta.description || config.description,
       canonical: siteUrl + '/' + slug + '.html',
+      jsonLd: slug === 'about' ? aboutJsonLd(siteUrl + '/about.html', meta.description || config.description) : '',
       content: pageContent
     });
 
