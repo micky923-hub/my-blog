@@ -217,6 +217,30 @@ function kstParts(date) {
 
 // 글 파일이 처음 추가된 커밋의 author 시각 { 파일이름: ISO 시각 }
 // git이 없거나 얕은 저장소(fetch-depth 1)면 시각이 틀리므로 빈 객체를 돌려준다.
+// 계산기 페이지 수정일(사이트맵 lastmod): 앱 폴더에서 화면·계산에 쓰는 파일(계획서·검토서 .md 제외)을 마지막으로 고친 커밋 날짜(한국 시간).
+// 얕은 저장소나 git이 없으면 날짜를 비워 둔다(잘못된 날짜보다 없는 편이 낫다).
+var appLastmodCache = null;
+function appLastmod(appPath) {
+  if (appLastmodCache === null) {
+    appLastmodCache = {};
+    try {
+      var execSync = require('child_process').execSync;
+      var opts = { encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'], env: Object.assign({}, process.env, { TZ: 'Asia/Seoul' }) };
+      if (execSync('git rev-parse --is-shallow-repository', opts).trim() === 'true') return '';
+      appLastmodCache.ok = true;
+      appLastmodCache.exec = function(dir) {
+        return execSync('git log -1 --date=format-local:%Y-%m-%d --format=%cd -- "' + dir + '" ":(exclude)' + dir + '*.md"', opts).trim();
+      };
+    } catch (e) { return ''; }
+  }
+  if (!appLastmodCache.ok) return '';
+  var dir = String(appPath).replace(/\/?$/, '/');
+  if (!(dir in appLastmodCache)) {
+    try { appLastmodCache[dir] = appLastmodCache.exec(dir); } catch (e) { appLastmodCache[dir] = ''; }
+  }
+  return appLastmodCache[dir];
+}
+
 function getPostTimes() {
   if (process.env.NO_GIT_TIMES === '1') {
     console.log('  [오늘의 글] NO_GIT_TIMES=1 — 커밋 시각 없이 대체 규칙으로 빌드합니다.');
@@ -1226,8 +1250,18 @@ function audioPlayerHtml(a, slug, title) {
 }
 
 // "## 자주 묻는 질문" 섹션의 **Q. 질문** + 답변 문단을 FAQPage 구조화 데이터로 바꾼다 (AI 검색·검색엔진이 질문과 답을 바로 읽게)
+// FAQ 답변을 화면에 보이는 글자 그대로의 평문으로 바꾼다 (그림 빼고, 링크는 글자만, 굵게 표시 빼기)
+function cleanFaqText(s) {
+  return String(s).trim()
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\*\*/g, '')
+    .replace(/\s*\n\s*/g, ' ')
+    .trim();
+}
+
 function parseFaq(md, filename) {
-  var m = md.match(/^##\s*자주 묻는 질문\s*$/m);
+  var m = md.match(/^##\s*자주 묻는 질문[^\n]*$/m);
   if (!m) return [];
   var rest = md.slice(m.index + m[0].length);
   var end = rest.search(/^##\s|^---\s*$|<!--\s*coupang:start/m);
@@ -1236,13 +1270,17 @@ function parseFaq(md, filename) {
   var re = /^\*\*Q\.\s*(.+?)\*\*\s*$([\s\S]*?)(?=^\*\*Q\.|(?![\s\S]))/gm;
   var q;
   while ((q = re.exec(rest)) !== null) {
-    var answer = q[2].trim()
-      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
-      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-      .replace(/\*\*/g, '')
-      .replace(/\s*\n\s*/g, ' ')
-      .trim();
+    var answer = cleanFaqText(q[2]);
     if (q[1].trim() && answer) items.push({ q: q[1].trim(), a: answer });
+  }
+  // 예전 형식: "**질문?** 답변"을 한 문단에 쓴 경우 (Q. 표시 없음)
+  if (items.length === 0) {
+    rest.split(/\n\s*\n/).forEach(function(par) {
+      var im = par.trim().match(/^\*\*([^*]+?)\*\*\s+([\s\S]+)$/);
+      if (!im) return;
+      var ia = cleanFaqText(im[2]);
+      if (im[1].trim() && ia) items.push({ q: im[1].trim(), a: ia });
+    });
   }
   if (items.length === 0) console.warn('  [경고] ' + filename + ': "자주 묻는 질문" 섹션에 **Q. 질문** 형식이 없어 FAQ 구조화 데이터를 만들지 않았습니다.');
   return items;
@@ -1833,7 +1871,7 @@ function buildSitemap(posts) {
   }
   if (fs.existsSync('apps.json')) {
     JSON.parse(fs.readFileSync('apps.json', 'utf-8')).forEach(function(app) {
-      urls.push({ loc: siteUrl + '/' + app.path });
+      urls.push({ loc: siteUrl + '/' + app.path, lastmod: appLastmod(app.path) });
     });
   }
   TOPICS.forEach(function(t) {
@@ -1888,33 +1926,43 @@ function buildRss(posts) {
   fs.writeFileSync(path.join(DIST, 'rss.xml'), rss);
 }
 
-// llms.txt 생성: AI 검색·챗봇이 사이트 구성을 한눈에 읽도록 글·계산기 목록을 마크다운으로 정리한다 (https://llmstxt.org)
+// llms.txt 생성: AI 검색·챗봇이 사이트 구성을 한눈에 읽도록 대표 글·계산기 목록을 마크다운으로 정리한다 (https://llmstxt.org)
+// 대표 글은 llms-featured.json(글 slug 목록)에서 고른다. 전체 글 목록은 llms-full.txt에 따로 둔다.
 function buildLlmsTxt(posts) {
-  var name = config.titleKo ? config.titleKo + ' (' + config.title + ')' : config.title;
-  var lines = ['# ' + name, '', '> ' + config.description, ''];
-  lines.push('한국 독자를 위한 절세·연금·보험·대출·투자 실전 가이드와 무료 금융 계산기입니다. 운영: 블루엠파트너스. 세법·금리 수치는 각 글에 적힌 기준 시점을 따릅니다.', '');
-  lines.push('- [소개](' + siteUrl + '/about.html): 운영자와 편집 원칙');
-  lines.push('');
-  if (fs.existsSync('apps.json')) {
-    var apps = JSON.parse(fs.readFileSync('apps.json', 'utf8'));
-    lines.push('## 무료 계산기', '');
-    apps.forEach(function(a) {
-      lines.push('- [' + a.title + '](' + siteUrl + '/' + a.path + '): ' + String(a.description || '').replace(/\s+/g, ' '));
-    });
-    lines.push('');
-  }
-  if (TOPICS.length) {
-    lines.push('## 주제별 모음', '');
-    TOPICS.forEach(function(t) { lines.push('- [' + t.title + '](' + siteUrl + '/topics/' + t.slug + '.html): ' + t.description); });
-    lines.push('');
-  }
-  lines.push('## 글', '');
-  posts.forEach(function(p) {
-    if (p.noindex) return; // 검색 제외 글은 AI 검색 안내에도 넣지 않는다
+  var oneLine = function(s) { return String(s || '').replace(/\s+/g, ' ').trim(); };
+  var postLine = function(p) {
     var when = p.updated ? p.updated + ' 업데이트' : p.date;
-    lines.push('- [' + p.title + '](' + siteUrl + '/posts/' + p.slug + '.html): ' + String(p.summary || '').replace(/\s+/g, ' ') + ' (' + when + ')');
-  });
+    return '- [' + p.title + '](' + siteUrl + '/posts/' + p.slug + '.html): ' + oneLine(p.summary) + ' (' + when + ')';
+  };
+  var head = ['# ' + (config.titleKo || config.title), '', '> ' + oneLine(config.description), '',
+    '한국 독자를 위한 절세·연금·보험·대출·투자 실전 가이드와 무료 금융 계산기입니다. 세법·금리 수치는 각 글에 적힌 기준 시점을 따릅니다.', '',
+    '- [소개](' + siteUrl + '/about.html): 편집 책임자와 편집 원칙',
+    '- [전체 글 목록](' + siteUrl + '/llms-full.txt): 검색에 공개한 모든 글', ''];
+  var visible = posts.filter(function(p) { return !p.noindex; }); // 검색 제외 글은 AI 검색 안내에도 넣지 않는다
+  var bySlug = {};
+  visible.forEach(function(p) { bySlug[p.slug] = p; });
+  var featured = fs.existsSync('llms-featured.json') ? JSON.parse(fs.readFileSync('llms-featured.json', 'utf8')) : [];
+  featured.forEach(function(s) { if (!bySlug[s]) throw new Error('[빌드 중단] llms-featured.json의 글을 찾을 수 없거나 검색 제외 글입니다: ' + s); });
+  var apps = fs.existsSync('apps.json') ? JSON.parse(fs.readFileSync('apps.json', 'utf8')) : [];
+  var appLines = apps.map(function(a) { return '- [' + a.title + '](' + siteUrl + '/' + a.path + '): ' + oneLine(a.description); });
+
+  var lines = head.slice();
+  lines.push('## 주요 글', '');
+  featured.forEach(function(s) { lines.push(postLine(bySlug[s])); });
+  lines.push('', '## 계산기', '');
+  lines = lines.concat(appLines);
   fs.writeFileSync(path.join(DIST, 'llms.txt'), lines.join('\n') + '\n');
+
+  var full = head.filter(function(l) { return l.indexOf('/llms-full.txt') === -1; });
+  full.push('## 계산기', '');
+  full = full.concat(appLines);
+  if (TOPICS.length) {
+    full.push('', '## 주제별 모음', '');
+    TOPICS.forEach(function(t) { full.push('- [' + t.title + '](' + siteUrl + '/topics/' + t.slug + '.html): ' + oneLine(t.description)); });
+  }
+  full.push('', '## 전체 글', '');
+  visible.forEach(function(p) { full.push(postLine(p)); });
+  fs.writeFileSync(path.join(DIST, 'llms-full.txt'), full.join('\n') + '\n');
 }
 
 // robots.txt 생성
@@ -2029,7 +2077,7 @@ if (fs.existsSync('CNAME')) {
 if (fs.existsSync('ads.txt')) {
   fs.copyFileSync('ads.txt', path.join(DIST, 'ads.txt'));
 }
-console.log('  sitemap.xml, rss.xml, robots.txt, llms.txt 생성 완료');
+console.log('  sitemap.xml, rss.xml, robots.txt, llms.txt, llms-full.txt 생성 완료');
 
 console.log('\n빌드 완료! dist/ 폴더를 배포하세요.');
 console.log('로컬 확인: npm run dev');

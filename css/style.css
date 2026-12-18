@@ -3012,3 +3012,20 @@ a:focus-visible {
     min-height: 44px;
   }
 }
+
+/* 계산기 위쪽 "무엇을 계산하는지·기준·기준일" 안내 (각 계산기 index.html의 .calc-basis) */
+.calc-basis {
+  margin: 0.75rem auto 0;
+  max-width: 36rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  text-align: left;
+}
+.calc-basis p { margin: 0; }
+.calc-basis p + p { margin-top: 0.25rem; }
+.calc-basis-date { font-weight: 600; color: var(--color-text); }
