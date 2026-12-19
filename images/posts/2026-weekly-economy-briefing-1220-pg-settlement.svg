@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-labelledby="t d">
+  <title id="t">결제대행업체 정산대금 외부관리 비율 단계별 상향</title>
+  <desc id="d">결제대행(PG)업자가 판매자 정산대금을 회사 밖에 맡겨야 하는 비율은 2026년 12월 17일 60%, 2027년 12월 17일 80%, 2028년 12월 17일부터 100%에 가깝게 오릅니다. 정산대금 500만 원을 가정하면 따로 보관되는 돈은 300만 원, 400만 원, 거의 500만 원입니다.</desc>
+  <rect x="0" y="0" width="560" height="440" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">정산대금 보호가 커져요</text>
+    <text x="32" y="88" font-size="17" fill="#475569">받을 정산대금이 500만 원이라고 가정하면</text>
+
+    <text x="32" y="140" font-size="17" font-weight="700" fill="#334155">2026년 12월 17일부터 60%</text>
+    <rect x="32" y="152" width="300" height="20" rx="6" fill="#e2e8f0"/>
+    <rect x="32" y="152" width="180" height="20" rx="6" fill="#60a5fa"/>
+    <text x="32" y="204" font-size="20" font-weight="800" fill="#1e3a8a">300만 원 따로 보관</text>
+
+    <text x="32" y="250" font-size="17" font-weight="700" fill="#334155">2027년 12월 17일부터 80%</text>
+    <rect x="32" y="262" width="300" height="20" rx="6" fill="#e2e8f0"/>
+    <rect x="32" y="262" width="240" height="20" rx="6" fill="#2563eb"/>
+    <text x="32" y="314" font-size="20" font-weight="800" fill="#1e3a8a">400만 원 따로 보관</text>
+
+    <text x="32" y="360" font-size="17" font-weight="700" fill="#334155">2028년 12월 17일부터 100%에 가깝게</text>
+    <rect x="32" y="372" width="300" height="20" rx="6" fill="#0d9488"/>
+    <text x="32" y="420" font-size="20" font-weight="800" fill="#115e59">거의 500만 원 따로 보관</text>
+  </g>
+</svg>
