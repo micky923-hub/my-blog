@@ -2186,6 +2186,29 @@
       "checkYear": 2026,
       "addedAt": "2026-12-17",
       "addedBy": "routine"
+    },
+    {
+      "id": "first-visit-telemedicine",
+      "term": "초진 비대면진료",
+      "category": "보험",
+      "level": 2,
+      "short": "처음 가거나 6개월 안에 같은 증상으로 대면진료를 받지 않은 의원에서 받는 비대면진료",
+      "lines": [
+        "처음 가는 의원이면 초진 비대면진료가 돼요.",
+        "주소지와 같은 시·도 의원에서 받는 것이 원칙이에요.",
+        "약은 7일 이내로 처방받는 것이 원칙이에요."
+      ],
+      "example": "고향에 주민등록을 둔 직장인은 사는 곳을 실거주지로 등록해야 근처 의원에서 초진 비대면진료를 받기 쉬워요.",
+      "quiz": {
+        "statement": "초진 비대면진료로는 30일치 약을 몇 번이든 받을 수 있다.",
+        "answer": false,
+        "explain": "30일 이내 처방은 모든 의료기관을 합쳐 1년에 1번만 돼요."
+      },
+      "post": "2026-telemedicine-institutionalization-guide",
+      "postLabel": "비대면진료 제도화 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-21",
+      "addedBy": "routine"
     }
   ]
 }
