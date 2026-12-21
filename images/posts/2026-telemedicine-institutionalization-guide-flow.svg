@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+  <title id="t">나는 어떤 비대면진료를 받게 될까</title>
+  <desc id="d">2026년 12월 24일부터 최근 6개월 안에 같은 의원에서 같은 증상으로 대면진료를 받았다면 일반 비대면진료로 지역과 처방일수 제한이 없습니다. 그렇지 않으면 초진 비대면진료로 주민등록지나 등록한 실거주지와 같은 시·도 의원에서 7일 이내 처방이 원칙이고, 하던 치료를 이어가야 하면 모든 의료기관을 합쳐 연 1회 30일 이내 처방이 가능합니다.</desc>
+  <rect x="0" y="0" width="560" height="520" rx="22" fill="#f0f9ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">나는 어떤 비대면진료일까</text>
+    <text x="32" y="88" font-size="17" fill="#475569">2026년 12월 24일 시행 기준</text>
+
+    <rect x="32" y="110" width="496" height="86" rx="14" fill="#ffffff" stroke="#38bdf8" stroke-width="2"/>
+    <text x="280" y="145" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">최근 6개월 안에 그 의원에서</text>
+    <text x="280" y="175" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">같은 증상으로 대면진료를 받았나요?</text>
+
+    <line x1="150" y1="196" x2="150" y2="236" stroke="#64748b" stroke-width="2"/>
+    <line x1="410" y1="196" x2="410" y2="236" stroke="#64748b" stroke-width="2"/>
+    <text x="164" y="224" font-size="17" font-weight="700" fill="#15803d">예</text>
+    <text x="424" y="224" font-size="17" font-weight="700" fill="#c2410c">아니요</text>
+
+    <rect x="32" y="240" width="236" height="230" rx="14" fill="#dcfce7"/>
+    <text x="150" y="276" font-size="20" font-weight="800" fill="#166534" text-anchor="middle">일반 비대면진료</text>
+    <text x="52" y="318" font-size="17" fill="#14532d">· 지역 제한 없음</text>
+    <text x="52" y="350" font-size="17" fill="#14532d">· 처방일수 제한 없음</text>
+    <text x="66" y="382" font-size="17" fill="#14532d">(의사 판단)</text>
+    <text x="52" y="414" font-size="17" fill="#14532d">· 만성질환 정기 처방에</text>
+    <text x="66" y="440" font-size="17" fill="#14532d">맞는 방식</text>
+
+    <rect x="292" y="240" width="236" height="230" rx="14" fill="#ffedd5"/>
+    <text x="410" y="276" font-size="20" font-weight="800" fill="#9a3412" text-anchor="middle">초진 비대면진료</text>
+    <text x="310" y="318" font-size="17" fill="#7c2d12">· 같은 시·도 의원 원칙</text>
+    <text x="310" y="350" font-size="17" fill="#7c2d12">· 처방 7일 이내 원칙</text>
+    <text x="310" y="382" font-size="17" fill="#7c2d12">· 하던 치료면 30일</text>
+    <text x="324" y="408" font-size="17" fill="#7c2d12">(모든 의료기관 합쳐</text>
+    <text x="324" y="434" font-size="17" fill="#7c2d12">연 1회)</text>
+
+    <text x="32" y="502" font-size="15" fill="#64748b">희귀질환자·등록장애인 등은 지역 제한 예외 · 출처: 보건복지부</text>
+  </g>
+</svg>
