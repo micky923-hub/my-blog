@@ -177,4 +177,4 @@ image: https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=400&
 ---
 
 > 📅 **함께 보면 좋은 글**  
-> 희귀·난치 질환으로 장애인증명서를 받은 부모님은 [부모님 부양가족 공제 조건](/posts/2026-parents-dependent-deduction-guide.html)에서 장애인 공제를 확인하세요. 간병비 부담은 [간병비 한 달 370만 원, 통합서비스 병동과 장기요양부터](/posts/2026-caregiver-cost-insurance-guide.html), 병원비 청구는 [실손보험 청구 방법](/posts/2026-medical-insurance-claim-guide.html)에 정리했습니다.
+> 희귀·난치 질환으로 장애인증명서를 받은 부모님은 [부모님 부양가족 공제 조건](/posts/2026-parents-dependent-deduction-guide.html)에서 장애인 공제를 확인하세요. 간병비 부담은 [간병비 한 달 370만 원, 통합서비스 병동과 장기요양부터](/posts/2026-caregiver-cost-insurance-guide.html), 병원비 청구는 [실손보험 청구 방법](/posts/2026-medical-insurance-claim-guide.html)에 정리했습니다. 희귀질환자는 초진이어도 다른 시·도 의원에서 비대면진료를 받을 수 있으니 [비대면진료 제도화 정리](/posts/2026-telemedicine-institutionalization-guide.html)도 함께 보세요.
