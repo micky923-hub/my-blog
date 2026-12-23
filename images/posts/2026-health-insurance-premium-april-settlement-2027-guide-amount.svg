@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d">
+  <title id="t">2027년 4월 건강보험료 연말정산 예시 금액</title>
+  <desc id="d">2026년 귀속 근로자 몫 요율 3.595%와 장기요양 13.14%로 계산한 4월 추가 납부액 예시입니다. 월 400만 원에서 1월부터 440만 원으로 오르면 약 19만 5,234원, 성과급 500만 원은 약 20만 3,369원, 성과급 1,000만 원은 약 40만 6,738원, 월급 인상과 성과급 1,000만 원이 함께 있으면 약 60만 1,973원입니다.</desc>
+  <rect x="0" y="0" width="560" height="500" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">4월에 더 내는 건강보험료</text>
+    <text x="32" y="88" font-size="17" fill="#475569">2026년 귀속, 근로자 몫(장기요양 포함) 예시</text>
+
+    <text x="32" y="134" font-size="17" font-weight="700" fill="#0f172a">월급 400만→440만 원</text>
+    <rect x="32" y="146" width="160" height="34" rx="8" fill="#93c5fd"/>
+    <text x="204" y="170" font-size="17" font-weight="700" fill="#1e3a8a">약 19만 5,234원</text>
+
+    <text x="32" y="218" font-size="17" font-weight="700" fill="#0f172a">성과급 500만 원</text>
+    <rect x="32" y="230" width="167" height="34" rx="8" fill="#60a5fa"/>
+    <text x="211" y="254" font-size="17" font-weight="700" fill="#1e3a8a">약 20만 3,369원</text>
+
+    <text x="32" y="302" font-size="17" font-weight="700" fill="#0f172a">성과급 1,000만 원</text>
+    <rect x="32" y="314" width="333" height="34" rx="8" fill="#3b82f6"/>
+    <text x="377" y="338" font-size="17" font-weight="700" fill="#1e3a8a">약 40만 6,738원</text>
+
+    <text x="32" y="386" font-size="17" font-weight="700" fill="#0f172a">월급 인상 + 성과급 1,000만 원</text>
+    <rect x="32" y="398" width="493" height="34" rx="8" fill="#f97316"/>
+    <text x="48" y="422" font-size="17" font-weight="800" fill="#ffffff">약 60만 1,973원</text>
+
+    <text x="32" y="470" font-size="15" fill="#64748b">더 받은 보수 × 3.595%, 그 13.14%를 장기요양으로 더함</text>
+  </g>
+</svg>

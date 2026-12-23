@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="t d">
+  <title id="t">2027년 건강보험료 연말정산 흐름</title>
+  <desc id="d">2026년 1월부터 12월까지 신고된 보수월액으로 보험료를 냅니다. 회사는 2027년 3월 31일까지 2026년 보수총액을 공단에 알립니다. 공단은 차액을 4월분 보험료에 붙입니다. 본인 부담 추가 보험료가 1만 80원 이상이면 4월분 납부기한인 5월 10일 전에 회사를 통해 최대 12회 분할납부를 신청할 수 있습니다.</desc>
+  <rect x="0" y="0" width="560" height="560" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">2027년 4월 정산 흐름</text>
+    <text x="32" y="88" font-size="17" fill="#475569">날짜를 달력에 적어 두세요</text>
+
+    <rect x="32" y="112" width="496" height="74" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <text x="52" y="142" font-size="18" font-weight="800" fill="#15803d">2026년 1~12월</text>
+    <text x="52" y="170" font-size="17" fill="#0f172a">신고된 보수월액으로 매달 보험료 납부</text>
+    <path d="M280 192 L280 212" stroke="#16a34a" stroke-width="3"/>
+    <path d="M272 206 L280 218 L288 206 Z" fill="#16a34a"/>
+
+    <rect x="32" y="222" width="496" height="74" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <text x="52" y="252" font-size="18" font-weight="800" fill="#15803d">2027년 3월 31일까지</text>
+    <text x="52" y="280" font-size="17" fill="#0f172a">회사가 2026년 보수총액을 공단에 통보</text>
+    <path d="M280 302 L280 322" stroke="#16a34a" stroke-width="3"/>
+    <path d="M272 316 L280 328 L288 316 Z" fill="#16a34a"/>
+
+    <rect x="32" y="332" width="496" height="74" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <text x="52" y="362" font-size="18" font-weight="800" fill="#15803d">2027년 4월분 보험료</text>
+    <text x="52" y="390" font-size="17" fill="#0f172a">차액을 더 내거나 돌려받음</text>
+    <path d="M280 412 L280 432" stroke="#f97316" stroke-width="3"/>
+    <path d="M272 426 L280 438 L288 426 Z" fill="#f97316"/>
+
+    <rect x="32" y="442" width="496" height="80" rx="14" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+    <text x="52" y="474" font-size="18" font-weight="800" fill="#c2410c">5월 10일 납부기한 전</text>
+    <text x="52" y="504" font-size="17" fill="#0f172a">1만 80원 이상이면 최대 12회 분할 신청</text>
+
+    <text x="32" y="546" font-size="15" fill="#64748b">분할은 회사(사업장)를 통해 신청 · 출처: 보건복지부</text>
+  </g>
+</svg>
