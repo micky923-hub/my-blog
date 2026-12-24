@@ -2232,6 +2232,29 @@
       "checkYear": 2026,
       "addedAt": "2026-12-21",
       "addedBy": "routine"
+    },
+    {
+      "id": "monthly-insured-wage",
+      "term": "보수월액",
+      "category": "보험",
+      "level": 2,
+      "short": "직장 건강보험료를 매달 계산할 때 기준으로 삼는 월 보수",
+      "lines": [
+        "회사가 신고해 둔 한 달 보수를 보수월액이라고 해요.",
+        "매달 건강보험료는 보수월액에 3.595%를 곱해 근로자 몫을 내요.",
+        "실제 보수와 다르면 다음 해 4월에 차액을 정산해요."
+      ],
+      "example": "월 400만 원으로 신고된 직장인이 성과급 1,000만 원을 받으면 다음 해 4월에 약 40만 6,738원을 더 내요.",
+      "quiz": {
+        "statement": "보수월액보다 실제 보수가 많았다면 다음 해 4월에 건강보험료를 더 낸다.",
+        "answer": true,
+        "explain": "공단이 지난해 보수 총액으로 다시 계산해 차액을 4월분 보험료에 붙여요."
+      },
+      "post": "2026-health-insurance-premium-april-settlement-2027-guide",
+      "postLabel": "건강보험료 연말정산 읽기",
+      "checkYear": 2026,
+      "addedAt": "2026-12-24",
+      "addedBy": "routine"
     }
   ]
 }
