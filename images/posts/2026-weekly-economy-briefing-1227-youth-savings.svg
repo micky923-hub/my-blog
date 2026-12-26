@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d">
+  <title id="t">청년미래적금 월 50만 원 납입 시 지원비율별 정부 지원액</title>
+  <desc id="d">청년미래적금에 월 50만 원을 넣는다고 가정하면 정부 지원은 우대형 12%일 때 월 6만 원, 2027년 경제정책방향의 15%일 때 월 7만 5,000원, 비수도권 중소기업 재직자 25%일 때 월 12만 5,000원입니다. 3년이면 각각 216만 원, 270만 원, 450만 원입니다.</desc>
+  <rect x="0" y="0" width="560" height="470" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">정부 지원이 이만큼 늘어요</text>
+    <text x="32" y="88" font-size="17" fill="#475569">청년미래적금 월 50만 원 납입 가정, 월 지원액</text>
+
+    <text x="32" y="140" font-size="18" font-weight="700" fill="#334155">지금 우대형 12%</text>
+    <rect x="32" y="152" width="144" height="34" rx="7" fill="#94a3b8"/>
+    <text x="188" y="176" font-size="18" font-weight="700" fill="#334155">월 6만 원</text>
+
+    <text x="32" y="232" font-size="18" font-weight="700" fill="#334155">2027년 우대형 15%</text>
+    <rect x="32" y="244" width="180" height="34" rx="7" fill="#2563eb"/>
+    <text x="224" y="268" font-size="18" font-weight="800" fill="#1e3a8a">월 7만 5,000원</text>
+
+    <text x="32" y="324" font-size="18" font-weight="700" fill="#334155">비수도권 중소기업 25%</text>
+    <rect x="32" y="336" width="300" height="34" rx="7" fill="#16a34a"/>
+    <text x="344" y="360" font-size="18" font-weight="800" fill="#14532d">월 12만 5,000원</text>
+
+    <text x="32" y="414" font-size="16" fill="#475569">3년 합계: 216만 원 → 270만 원 → 450만 원</text>
+    <text x="32" y="440" font-size="15" fill="#64748b">시행 시기·세부 기준은 공고 전, 납입 한도는 지금 기준</text>
+  </g>
+</svg>
