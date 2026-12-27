@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+  <title id="t">2027년 1월 개인투자용 국채 만기 보유 시 세전 수익률</title>
+  <desc id="d">2027년 1월 발행 개인투자용 국채를 만기까지 보유하면 세전 수익률은 3년물 이표채 약 11.1%, 3년물 복리채 약 11.5%, 5년물 약 21.7%, 10년물 약 57.4%, 20년물 약 162.8%입니다. 청약 기간은 1월 11일부터 15일까지입니다.</desc>
+  <rect x="0" y="0" width="560" height="520" rx="22" fill="#f8fafc"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">오래 들고 있을수록 커져요</text>
+    <text x="32" y="88" font-size="17" fill="#475569">1월 개인투자용 국채, 만기 보유 시 세전 수익률</text>
+
+    <text x="32" y="136" font-size="18" font-weight="700" fill="#334155">3년 이표채</text>
+    <rect x="150" y="116" width="22" height="30" rx="6" fill="#94a3b8"/>
+    <text x="182" y="138" font-size="18" font-weight="700" fill="#334155">약 11.1%</text>
+
+    <text x="32" y="196" font-size="18" font-weight="700" fill="#334155">3년 복리채</text>
+    <rect x="150" y="176" width="23" height="30" rx="6" fill="#94a3b8"/>
+    <text x="183" y="198" font-size="18" font-weight="700" fill="#334155">약 11.5%</text>
+
+    <text x="32" y="256" font-size="18" font-weight="700" fill="#334155">5년물</text>
+    <rect x="150" y="236" width="44" height="30" rx="6" fill="#60a5fa"/>
+    <text x="204" y="258" font-size="18" font-weight="700" fill="#334155">약 21.7%</text>
+
+    <text x="32" y="316" font-size="18" font-weight="700" fill="#334155">10년물</text>
+    <rect x="150" y="296" width="117" height="30" rx="6" fill="#2563eb"/>
+    <text x="277" y="318" font-size="18" font-weight="800" fill="#1e3a8a">약 57.4%</text>
+
+    <text x="32" y="376" font-size="18" font-weight="700" fill="#334155">20년물</text>
+    <rect x="150" y="356" width="330" height="30" rx="6" fill="#1d4ed8"/>
+    <text x="160" y="378" font-size="18" font-weight="800" fill="#ffffff">약 162.8%</text>
+
+    <rect x="32" y="414" width="496" height="74" rx="12" fill="#e0e7ff"/>
+    <text x="48" y="444" font-size="17" font-weight="700" fill="#1e3a8a">청약 1월 11일(월)~15일(금), 최소 10만 원</text>
+    <text x="48" y="472" font-size="15" fill="#334155">중간에 팔면 가산금리·복리 이자 없이 단리 이자만</text>
+  </g>
+</svg>
