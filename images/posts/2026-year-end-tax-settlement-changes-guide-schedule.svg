@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 540" role="img" aria-labelledby="t d">
+  <title id="t">2027년 1월 연말정산 간소화 일정</title>
+  <desc id="d">1월 14일 회사가 홈택스에 근로자 명단을 등록하고, 1월 15일 간소화 서비스가 열립니다. 1월 15일부터 17일까지 의료비 신고센터를 운영하고, 1월 19일 일괄제공 동의가 마감됩니다. 1월 20일부터 22일까지 국세청이 회사로 자료를 보냅니다.</desc>
+  <rect x="0" y="0" width="560" height="540" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">1월 연말정산 일정</text>
+    <text x="32" y="88" font-size="17" fill="#475569">2026년 귀속, 국세청 발표 기준</text>
+    <line x1="62" y1="128" x2="62" y2="480" stroke="#86efac" stroke-width="4"/>
+
+    <circle cx="62" cy="140" r="12" fill="#22c55e"/>
+    <text x="90" y="134" font-size="18" font-weight="800" fill="#166534">1월 14일</text>
+    <text x="90" y="160" font-size="16" fill="#0f172a">회사가 홈택스에 근로자 명단 등록</text>
+
+    <circle cx="62" cy="222" r="12" fill="#22c55e"/>
+    <text x="90" y="216" font-size="18" font-weight="800" fill="#166534">1월 15일</text>
+    <text x="90" y="242" font-size="16" fill="#0f172a">간소화 서비스 개통, 공제자료 46종</text>
+
+    <circle cx="62" cy="304" r="12" fill="#22c55e"/>
+    <text x="90" y="298" font-size="18" font-weight="800" fill="#166534">1월 15~17일</text>
+    <text x="90" y="324" font-size="16" fill="#0f172a">빠진 의료비는 신고센터에 알리기</text>
+
+    <circle cx="62" cy="386" r="14" fill="#f97316"/>
+    <text x="90" y="380" font-size="18" font-weight="800" fill="#c2410c">1월 19일 마감</text>
+    <text x="90" y="406" font-size="16" fill="#0f172a">홈택스·모바일 홈택스 일괄제공 동의</text>
+
+    <circle cx="62" cy="468" r="12" fill="#22c55e"/>
+    <text x="90" y="462" font-size="18" font-weight="800" fill="#166534">1월 20~22일</text>
+    <text x="90" y="488" font-size="16" fill="#0f172a">국세청이 회사로 자료 제공</text>
+
+    <text x="32" y="522" font-size="15" fill="#64748b">같은 회사에서 이미 동의했다면 다시 하지 않아도 됩니다</text>
+  </g>
+</svg>

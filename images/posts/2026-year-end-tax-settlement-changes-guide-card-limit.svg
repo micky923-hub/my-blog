@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+  <title id="t">자녀 수별 카드 소득공제 기본한도 (2026년 귀속)</title>
+  <desc id="d">총급여 7천만 원 이하는 자녀가 없으면 300만 원, 자녀 1명이면 350만 원, 2명 이상이면 400만 원입니다. 총급여 7천만 원 초과는 250만 원, 275만 원, 300만 원입니다. 카드 사용액이 총급여의 25%를 넘어야 공제가 시작됩니다.</desc>
+  <rect x="0" y="0" width="560" height="520" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">자녀 수별 카드 공제 한도</text>
+    <text x="32" y="88" font-size="17" fill="#475569">2026년 귀속 연말정산, 기본한도 기준</text>
+
+    <text x="32" y="132" font-size="18" font-weight="800" fill="#1e3a8a">총급여 7천만 원 이하</text>
+    <text x="32" y="166" font-size="16" fill="#0f172a">자녀 없음</text>
+    <rect x="130" y="148" width="240" height="28" rx="7" fill="#bfdbfe"/>
+    <text x="382" y="168" font-size="17" font-weight="700" fill="#1e3a8a">300만 원</text>
+    <text x="32" y="210" font-size="16" fill="#0f172a">자녀 1명</text>
+    <rect x="130" y="192" width="280" height="28" rx="7" fill="#60a5fa"/>
+    <text x="422" y="212" font-size="17" font-weight="700" fill="#1e3a8a">350만 원</text>
+    <text x="32" y="254" font-size="16" fill="#0f172a">자녀 2명+</text>
+    <rect x="130" y="236" width="320" height="28" rx="7" fill="#2563eb"/>
+    <text x="462" y="256" font-size="17" font-weight="800" fill="#1e3a8a">400만 원</text>
+
+    <text x="32" y="310" font-size="18" font-weight="800" fill="#9a3412">총급여 7천만 원 초과</text>
+    <text x="32" y="344" font-size="16" fill="#0f172a">자녀 없음</text>
+    <rect x="130" y="326" width="200" height="28" rx="7" fill="#fed7aa"/>
+    <text x="342" y="346" font-size="17" font-weight="700" fill="#9a3412">250만 원</text>
+    <text x="32" y="388" font-size="16" fill="#0f172a">자녀 1명</text>
+    <rect x="130" y="370" width="220" height="28" rx="7" fill="#fb923c"/>
+    <text x="362" y="390" font-size="17" font-weight="700" fill="#9a3412">275만 원</text>
+    <text x="32" y="432" font-size="16" fill="#0f172a">자녀 2명+</text>
+    <rect x="130" y="414" width="240" height="28" rx="7" fill="#ea580c"/>
+    <text x="382" y="434" font-size="17" font-weight="800" fill="#9a3412">300만 원</text>
+
+    <text x="32" y="480" font-size="15" fill="#64748b">카드 사용액이 총급여의 25%를 넘어야 공제가 시작됩니다</text>
+  </g>
+</svg>
