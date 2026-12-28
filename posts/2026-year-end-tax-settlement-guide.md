@@ -199,4 +199,4 @@ image: https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&
 > 연금저축·IRP로 연말정산에서 얼마를 돌려받을 수 있는지 미리 계산해 보세요.
 
 > 💵 **매달 떼는 소득세부터 보세요: [연봉 실수령액 계산기 →](/apps/salary-net-calculator/)**  
-> 월급에서 빠지는 소득세를 먼저 어림해 보고, 정확한 값은 급여명세서로 확인하세요. 부모님을 올릴 수 있는지는 [부모님 부양가족 공제 조건](/posts/2026-parents-dependent-deduction-guide.html)에서 확인하세요.
+> 월급에서 빠지는 소득세를 먼저 어림해 보고, 정확한 값은 급여명세서로 확인하세요. 부모님을 올릴 수 있는지는 [부모님 부양가족 공제 조건](/posts/2026-parents-dependent-deduction-guide.html)에서 확인하세요. 올해 새로 바뀐 공제는 [연말정산 달라지는 점 2026년 귀속](/posts/2026-year-end-tax-settlement-changes-guide.html)에 모았어요.
