@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="t d">
+  <title id="t">2027년 모두의카드 한 달 환급액 예시</title>
+  <desc id="d">수도권 지하철 1회 1,500원으로 44회 타는 직장인이 출근을 오전 7시 전에 하면 월 환급액이 1만 3,200원에서 2만 3,100원으로 늘어납니다. 1회 3,000원 광역버스 이용자는 3만 2천 원에서 4만 6,200원으로, 1회 900원으로 40회 타고 절반을 오후 7시~8시에 귀가하는 중학생은 1만 2,600원에서 1만 6,200원으로 늘어납니다.</desc>
+  <rect x="0" y="0" width="560" height="560" rx="22" fill="#eff6ff"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">한 달 환급액, 얼마나 늘까</text>
+    <text x="32" y="88" font-size="16" fill="#475569">가정한 예시 · 회색 2026년 12월, 파랑 2027년 1월부터</text>
+
+    <!-- scale: 50,000원 = 330px -> 0.0066 px per won; bar start x=32 -->
+    <text x="32" y="140" font-size="18" font-weight="700" fill="#0f172a">지하철 직장인 · 7시 전 출근</text>
+    <rect x="32" y="152" width="87" height="30" rx="7" fill="#94a3b8"/>
+    <text x="129" y="174" font-size="16" fill="#334155">1만 3,200원</text>
+    <rect x="32" y="190" width="152" height="30" rx="7" fill="#2563eb"/>
+    <text x="194" y="212" font-size="17" font-weight="700" fill="#1e3a8a">2만 3,100원</text>
+
+    <text x="32" y="266" font-size="18" font-weight="700" fill="#0f172a">광역버스 직장인 · 7시 전 출근</text>
+    <rect x="32" y="278" width="211" height="30" rx="7" fill="#94a3b8"/>
+    <text x="253" y="300" font-size="16" fill="#334155">3만 2천 원</text>
+    <rect x="32" y="316" width="305" height="30" rx="7" fill="#2563eb"/>
+    <text x="347" y="338" font-size="17" font-weight="700" fill="#1e3a8a">4만 6,200원</text>
+
+    <text x="32" y="392" font-size="18" font-weight="700" fill="#0f172a">중학생 · 학원 귀가 19~20시</text>
+    <rect x="32" y="404" width="83" height="30" rx="7" fill="#94a3b8"/>
+    <text x="125" y="426" font-size="16" fill="#334155">1만 2,600원</text>
+    <rect x="32" y="442" width="107" height="30" rx="7" fill="#2563eb"/>
+    <text x="149" y="464" font-size="17" font-weight="700" fill="#1e3a8a">1만 6,200원</text>
+
+    <text x="32" y="510" font-size="15" fill="#64748b">지하철 1,500원×44회 · 버스 3,000원×44회 · 중학생 900원×40회</text>
+    <text x="32" y="536" font-size="15" fill="#64748b">출처: 국토교통부 보도자료 환급률·기준금액으로 계산</text>
+  </g>
+</svg>

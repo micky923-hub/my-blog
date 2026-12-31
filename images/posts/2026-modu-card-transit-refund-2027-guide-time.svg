@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d">
+  <title id="t">모두의카드 출퇴근 시차시간, 2026년과 2027년 비교</title>
+  <desc id="d">2026년 아침 시차시간은 오전 5시 30분부터 6시 30분까지 한 시간이었고, 2027년 1월 1일부터는 오전 4시부터 7시까지 세 시간으로 늘어납니다. 오전 9시~10시, 오후 4시~5시, 오후 7시~8시는 그대로여서 하루 시차시간은 4시간에서 6시간이 됩니다.</desc>
+  <rect x="0" y="0" width="560" height="500" rx="22" fill="#f0fdf4"/>
+  <g font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif">
+    <text x="32" y="56" font-size="27" font-weight="800" fill="#0f172a">아침 추가 환급 시간이 3배로</text>
+    <text x="32" y="88" font-size="17" fill="#475569">시차시간에 타면 일반 국민 50% 환급</text>
+
+    <text x="32" y="140" font-size="18" font-weight="700" fill="#0f172a">2026년 아침</text>
+    <rect x="32" y="156" width="496" height="44" rx="10" fill="#e2e8f0"/>
+    <!-- scale: 4시=32, 8시=528 -> 124px per hour -->
+    <rect x="218" y="156" width="124" height="44" rx="10" fill="#94a3b8"/>
+    <text x="280" y="185" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5:30~6:30</text>
+
+    <text x="32" y="246" font-size="18" font-weight="700" fill="#0f172a">2027년 1월부터</text>
+    <rect x="32" y="262" width="496" height="44" rx="10" fill="#e2e8f0"/>
+    <rect x="32" y="262" width="372" height="44" rx="10" fill="#16a34a"/>
+    <text x="218" y="291" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">4:00~7:00</text>
+
+    <text x="32" y="332" font-size="15" fill="#64748b">4시</text>
+    <text x="156" y="332" font-size="15" fill="#64748b" text-anchor="middle">5시</text>
+    <text x="280" y="332" font-size="15" fill="#64748b" text-anchor="middle">6시</text>
+    <text x="404" y="332" font-size="15" fill="#64748b" text-anchor="middle">7시</text>
+    <text x="528" y="332" font-size="15" fill="#64748b" text-anchor="end">8시</text>
+
+    <rect x="32" y="356" width="496" height="100" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="2"/>
+    <text x="52" y="390" font-size="17" font-weight="700" fill="#0f172a">그대로인 구간: 9~10시 · 16~17시 · 19~20시</text>
+    <text x="52" y="424" font-size="17" fill="#475569">하루 시차시간 4시간 → 6시간</text>
+
+    <text x="32" y="484" font-size="15" fill="#64748b">출처: 국토교통부 보도자료(2026년 12월 31일)</text>
+  </g>
+</svg>
